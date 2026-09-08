@@ -1,892 +1,1275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🍁 DIY JAPAN · Autumn Itinerary 3pax by Grace 🍁</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        body {
-            background: #7c3e2e;
-            background-image: radial-gradient(circle at 20% 30%, #d98c5f 8%, transparent 20%),
-                              radial-gradient(circle at 90% 70%, #b56532 10%, transparent 25%),
-                              linear-gradient(145deg, #c45d2b, #9e4a2b);
-            font-family: 'Lato', sans-serif;
-            padding: 30px 20px;
-            display: flex;
-            justify-content: center;
-        }
+<title>China 2027 | Red Dragon Travel Invite</title>
 
-        .autumn-card {
-            max-width: 1300px;
-            width: 100%;
-            background: rgba(255, 245, 230, 0.9);
-            backdrop-filter: blur(8px);
-            border-radius: 70px 70px 50px 50px;
-            box-shadow: 0 30px 50px rgba(150, 60, 20, 0.5),
-                        0 0 0 10px #fbe6c5,
-                        0 0 0 15px #c8672b;
-            padding: 40px 40px 35px;
-            border: 6px solid #fce2b1;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Noto+Serif+SC:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-        .header {
-            background: rgba(255, 235, 205, 0.8);
-            backdrop-filter: blur(12px);
-            padding: 30px 35px;
-            border-radius: 70px 20px 70px 20px;
-            border: 5px solid #ffe2a3;
-            box-shadow: 0 15px 0 #aa4f2e, 0 25px 20px -10px #6f2e0f;
-            margin-bottom: 35px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .header h1 {
-            font-size: 4rem;
-            font-weight: 900;
-            font-family: 'Playfair Display', serif;
-            color: #6b2e1a;
-            text-shadow: 5px 5px 0 #fec196, 8px 8px 0 #fff5dd;
-            line-height: 1.1;
-        }
-        .grace-badge {
-            background: #b95b2d;
-            color: #ffefd7;
-            font-size: 1.5rem;
-            font-weight: 700;
-            padding: 12px 35px;
-            border-radius: 100px;
-            border: 5px solid #feda90;
-            box-shadow: 0 8px 0 #73371d;
-            margin-top: 10px;
-            font-family: 'Lato', sans-serif;
-        }
-        .price-chip {
-            background: #e68a3e;
-            padding: 18px 32px;
-            border-radius: 80px;
-            font-weight: 900;
-            font-size: 1.8rem;
-            color: #2d221b;
-            border: 5px solid #fbe39f;
-            box-shadow: 0 7px 0 #9f481d;
-            font-family: 'Lato', sans-serif;
-        }
-        .pax-badge {
-            background: #d9b382;
-            padding: 8px 30px;
-            border-radius: 60px;
-            font-size: 1.4rem;
-            font-weight: 700;
-            color: #422312;
-            border: 4px solid #ffce96;
-            display: inline-block;
-            margin-top: 15px;
-            font-family: 'Lato', sans-serif;
-        }
+<style>
+:root {
+    --red: #9d0000;
+    --deep-red: #520000;
+    --dark-red: #260000;
+    --gold: #f6c453;
+    --light-gold: #ffe7a0;
+    --cream: #fff7df;
+    --black: #100000;
+}
 
-        .hotel-info {
-            background: #e6b071;
-            border-radius: 70px;
-            padding: 18px 40px;
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: #2f1b0e;
-            display: inline-flex;
-            align-items: center;
-            gap: 15px;
-            border: 5px solid #fde5b1;
-            box-shadow: 0 10px 0 #a55323;
-            margin-bottom: 15px;
-            font-family: 'Lato', sans-serif;
-        }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-        .day-tile {
-            margin: 20px 0;
-            background: #fff7eada;
-            backdrop-filter: blur(4px);
-            border-radius: 80px 30px 80px 30px;
-            border: 5px solid #ffeac2;
-            box-shadow: 12px 18px 0 #b25d2e, 0 20px 20px -8px #5f2c12;
-            overflow: hidden;
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-        .day-tile:hover {
-            transform: scale(1.01);
-            box-shadow: 14px 20px 0 #b25d2e, 0 25px 25px -8px #5f2c12;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        .day-header {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            flex-wrap: wrap;
-            background: #f8bc7c;
-            padding: 16px 30px;
-            border-bottom: 6px solid #c16529;
-            transition: background 0.3s ease;
-            position: relative;
-        }
-        .day-header:hover {
-            background: #f5ad66;
-        }
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--black);
+    color: var(--cream);
+    overflow-x: hidden;
+}
 
-        .day-header .toggle-icon {
-            margin-left: auto;
-            font-size: 1.8rem;
-            color: #6b2e1a;
-        }
+/* =========================
+   BACKGROUND
+========================= */
 
-        .day-badge {
-            background: #8f421f;
-            color: #fff2d4;
-            font-size: 2rem;
-            font-weight: 900;
-            padding: 8px 32px;
-            border-radius: 70px;
-            border: 5px solid #fddb9c;
-            font-family: 'Playfair Display', serif;
-        }
-        .day-date {
-            background: #3d2b1c;
-            color: #fbeac1;
-            padding: 10px 35px;
-            border-radius: 60px;
-            font-size: 1.4rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            font-family: 'Lato', sans-serif;
-        }
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(180,0,0,.35), transparent 25%),
+        radial-gradient(circle at 80% 10%, rgba(246,196,83,.12), transparent 20%),
+        radial-gradient(circle at 50% 90%, rgba(130,0,0,.4), transparent 35%),
+        linear-gradient(135deg, #120000 0%, #4b0000 45%, #120000 100%);
+}
 
-        .day-label {
-            background: #b1582b;
-            color: #fff1d4;
-            padding: 6px 25px;
-            border-radius: 60px;
-            font-size: 1.2rem;
-            font-weight: 700;
-            border: 3px solid #fde5b1;
-            box-shadow: 0 4px 0 #6f2e0f;
-            display: inline-block;
-            font-family: 'Lato', sans-serif;
-        }
+body::after {
+    content: "龍 龍 龍 龍 龍 龍 龍";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    opacity: .035;
+    color: var(--gold);
+    font-family: "Noto Serif SC", serif;
+    font-size: clamp(100px, 15vw, 250px);
+    line-height: 1.2;
+    word-spacing: 80px;
+    overflow: hidden;
+    pointer-events: none;
+}
 
-        .click-hint {
-            text-align: center;
-            font-size: 1.1rem;
-            color: #6b2e1a;
-            background: #f7e2b5;
-            padding: 10px 25px;
-            border-radius: 60px;
-            border: 3px solid #bb651e;
-            display: inline-block;
-            margin-bottom: 20px;
-            font-family: 'Lato', sans-serif;
-        }
-        .click-hint i {
-            margin-right: 10px;
-        }
+/* =========================
+   PAGES
+========================= */
 
-        .footer-modern {
-            background: #b1582b;
-            color: #fff1d4;
-            padding: 25px 40px;
-            border-radius: 70px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 45px;
-            flex-wrap: wrap;
-            font-family: 'Lato', sans-serif;
-        }
-        .footer-handle {
-            background: #3e1f10;
-            padding: 14px 45px;
-            border-radius: 60px;
-            font-size: 2rem;
-            font-weight: 700;
-            font-family: 'Playfair Display', serif;
-        }
-        .footer-note i {
-            margin-right: 8px;
-        }
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 30px 20px 60px;
+    animation: pageIn .7s ease;
+}
 
-        /* ===== MODAL STYLES ===== */
-        .modal-overlay {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.7);
-            backdrop-filter: blur(8px);
-            z-index: 9999;
-            justify-content: center;
-            align-items: center;
-            padding: 30px 20px;
-            animation: fadeIn 0.3s ease;
-        }
+.page.active {
+    display: block;
+}
 
-        .modal-overlay.active {
-            display: flex;
-        }
+@keyframes pageIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
+/* =========================
+   PARTICLES
+========================= */
 
-        .modal-content {
-            max-width: 900px;
-            width: 100%;
-            max-height: 90vh;
-            background: #fff7eada;
-            backdrop-filter: blur(12px);
-            border-radius: 70px 30px 70px 30px;
-            border: 6px solid #fce2b1;
-            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.6),
-                        0 0 0 8px #fbe6c5,
-                        0 0 0 15px #c8672b;
-            overflow-y: auto;
-            padding: 0;
-            animation: slideUp 0.3s ease;
-            font-family: 'Lato', sans-serif;
-        }
+.particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: -1;
+}
 
-        @keyframes slideUp {
-            from { transform: translateY(40px); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
-        }
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--gold);
+    animation: floatParticle linear infinite;
+}
 
-        .modal-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 20px 30px;
-            background: #f8bc7c;
-            border-radius: 64px 24px 0 0;
-            border-bottom: 6px solid #c16529;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-        .modal-header .modal-title {
-            font-size: 2rem;
-            font-weight: 900;
-            color: #3d2b1c;
-            font-family: 'Playfair Display', serif;
-        }
-        .modal-header .modal-close {
-            background: #8f421f;
-            color: #fff2d4;
-            border: none;
-            font-size: 1.8rem;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            border: 4px solid #fddb9c;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .modal-header .modal-close:hover {
-            background: #6b2e1a;
-            transform: scale(1.1);
-        }
+@keyframes floatParticle {
+    from {
+        transform: translateY(110vh) scale(.5);
+        opacity: 0;
+    }
+    10% { opacity: .8; }
+    90% { opacity: .4; }
+    to {
+        transform: translateY(-10vh) scale(1.5);
+        opacity: 0;
+    }
+}
 
-        .modal-body {
-            padding: 25px 30px 30px;
-        }
+/* =========================
+   LANDING PAGE
+========================= */
 
-        .modal-body .time-activity-row {
-            display: flex;
-            align-items: baseline;
-            gap: 20px;
-            padding: 12px 0;
-            border-bottom: 2px dashed #d4925a;
-        }
-        .modal-body .time-activity-row:last-child {
-            border-bottom: none;
-        }
-        .modal-body .time-badge {
-            flex: 0 0 130px;
-            font-weight: 900;
-            font-size: 1.2rem;
-            color: #772f0e;
-            background: #f7dbbc;
-            padding: 6px 16px;
-            border-radius: 60px;
-            text-align: center;
-            border: 2px solid #b8602a;
-            font-family: 'Lato', sans-serif;
-        }
-        .modal-body .activity-text {
-            flex: 1;
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: #3e2416;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            flex-wrap: wrap;
-            font-family: 'Lato', sans-serif;
-        }
-        .modal-body .activity-text i {
-            font-size: 1.8rem;
-            color: #994a20;
-            min-width: 40px;
-        }
+.invite-wrapper {
+    width: min(1100px, 100%);
+    margin: auto;
+    text-align: center;
+}
 
-        .modal-body .alert-note {
-            background: #f7e2b5;
-            border-radius: 50px;
-            padding: 10px 28px;
-            margin: 10px 0 0 0;
-            border: 4px solid #bb651e;
-            font-weight: 700;
-            display: inline-block;
-            color: #401f0b;
-            font-family: 'Lato', sans-serif;
-        }
+.top-symbol {
+    font-family: "Noto Serif SC", serif;
+    font-size: clamp(70px, 12vw, 130px);
+    color: var(--gold);
+    text-shadow:
+        0 0 10px rgba(246,196,83,.8),
+        0 0 40px rgba(246,196,83,.3);
+    animation: pulseGold 3s infinite ease-in-out;
+}
 
-        .modal-body .movie-section,
-        .modal-body .fuji-section,
-        .modal-body .shibuya-section,
-        .modal-body .disney-section {
-            background: #fcf3e0;
-            border-radius: 40px;
-            padding: 15px 25px;
-            margin-bottom: 15px;
-            border: 4px solid #d4925a;
-        }
-        .modal-body .movie-section .movie-title,
-        .modal-body .fuji-section .fuji-title,
-        .modal-body .shibuya-section .shibuya-title,
-        .modal-body .disney-section .disney-title {
-            font-size: 1.6rem;
-            font-weight: 900;
-            color: #6b2e1a;
-            font-family: 'Playfair Display', serif;
-        }
-        .modal-body .movie-section .movie-title i,
-        .modal-body .fuji-section .fuji-title i,
-        .modal-body .shibuya-section .shibuya-title i,
-        .modal-body .disney-section .disney-title i {
-            margin-right: 10px;
-        }
+@keyframes pulseGold {
+    50% {
+        transform: scale(1.08);
+        text-shadow:
+            0 0 20px rgba(246,196,83,1),
+            0 0 60px rgba(246,196,83,.5);
+    }
+}
 
-        .modal-body .map-link {
-            color: #b1582b;
-            text-decoration: none;
-            font-weight: 700;
-            border-bottom: 2px dotted #b1582b;
-            transition: all 0.2s ease;
-            cursor: pointer;
-        }
-        .modal-body .map-link:hover {
-            color: #6b2e1a;
-            border-bottom: 2px solid #6b2e1a;
-        }
+.dragon-banner {
+    position: relative;
+    margin: 0 auto 25px;
+    padding: 35px 20px;
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+}
 
-        .modal-body .image-link {
-            color: #b1582b;
-            text-decoration: none;
-            font-weight: 700;
-            border-bottom: 2px dotted #b1582b;
-            transition: all 0.2s ease;
-            cursor: pointer;
-        }
-        .modal-body .image-link:hover {
-            color: #6b2e1a;
-            border-bottom: 2px solid #6b2e1a;
-        }
+.dragon-banner::before,
+.dragon-banner::after {
+    content: "🐉";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: clamp(45px, 7vw, 80px);
+    filter: drop-shadow(0 0 15px rgba(246,196,83,.45));
+}
 
-        .modal-body .video-link {
-            color: #b1582b;
-            text-decoration: none;
-            font-weight: 700;
-            border-bottom: 2px dotted #b1582b;
-            transition: all 0.2s ease;
-            cursor: pointer;
-        }
-        .modal-body .video-link:hover {
-            color: #6b2e1a;
-            border-bottom: 2px solid #6b2e1a;
-        }
+.dragon-banner::before {
+    left: 3%;
+}
 
-        .modal-body .extra-route-note {
-            background: #fcf3e0;
-            border-radius: 20px;
-            padding: 4px 16px;
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: #6f2e0f;
-            border: 2px dashed #b8602a;
-            display: inline-block;
-            font-family: 'Lato', sans-serif;
-        }
+.dragon-banner::after {
+    right: 3%;
+    transform: translateY(-50%) scaleX(-1);
+}
 
-        .modal-body .activity-img {
-            max-height: 60px;
-            border-radius: 12px;
-            border: 3px solid #b8602a;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-            transition: transform 0.2s ease;
-            cursor: pointer;
-        }
-        .modal-body .activity-img:hover {
-            transform: scale(1.1);
-        }
+.kicker {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
 
-        .modal-body .scene-photo {
-            max-height: 120px;
-            border-radius: 16px;
-            border: 4px solid #b8602a;
-            box-shadow: 0 6px 12px rgba(0,0,0,0.25);
-            transition: transform 0.2s ease;
-            cursor: pointer;
-        }
-        .modal-body .scene-photo:hover {
-            transform: scale(1.05);
-        }
+.main-title {
+    font-family: "Cinzel", serif;
+    font-size: clamp(38px, 8vw, 90px);
+    color: var(--cream);
+    text-shadow: 0 5px 30px rgba(0,0,0,.8);
+    letter-spacing: 3px;
+}
 
-        .modal-body .disney-img {
-            max-height: 200px;
-            width: 100%;
-            object-fit: cover;
-            border-radius: 16px;
-            border: 4px solid #b8602a;
-            box-shadow: 0 6px 12px rgba(0,0,0,0.25);
-            transition: transform 0.2s ease;
-            cursor: pointer;
-        }
-        .modal-body .disney-img:hover {
-            transform: scale(1.02);
-        }
+.year {
+    color: var(--gold);
+    display: block;
+    font-size: .75em;
+    margin-top: 5px;
+}
 
-        @media (max-width:750px){
-            .header h1{font-size:2.6rem;}
-            .modal-body .time-activity-row { flex-wrap: wrap; gap: 8px; }
-            .modal-body .time-badge { flex: 0 0 100px; }
-            .day-label { font-size: 1rem; padding: 4px 16px; }
-            .modal-body .activity-img { max-height: 40px; }
-            .modal-body .scene-photo { max-height: 80px; }
-            .modal-body .disney-img { max-height: 120px; }
-        }
-    </style>
+.tagline {
+    max-width: 650px;
+    margin: 20px auto 45px;
+    font-family: "Noto Serif SC", serif;
+    color: var(--light-gold);
+    font-size: clamp(15px, 2vw, 20px);
+    line-height: 1.8;
+}
+
+.tagline strong {
+    color: var(--gold);
+}
+
+.choice-title {
+    font-family: "Cinzel", serif;
+    font-size: clamp(20px, 3vw, 30px);
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+/* =========================
+   DESTINATION CARDS
+========================= */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    position: relative;
+    min-height: 320px;
+    padding: 35px 25px;
+    border: 1px solid rgba(246,196,83,.5);
+    border-radius: 20px;
+    cursor: pointer;
+    overflow: hidden;
+    background:
+        linear-gradient(145deg, rgba(150,0,0,.85), rgba(45,0,0,.95));
+    box-shadow:
+        inset 0 0 30px rgba(246,196,83,.06),
+        0 20px 50px rgba(0,0,0,.4);
+    transition: .35s ease;
+}
+
+.destination-card::before {
+    content: "";
+    position: absolute;
+    inset: -100%;
+    background: linear-gradient(
+        45deg,
+        transparent 45%,
+        rgba(255,231,160,.15) 50%,
+        transparent 55%
+    );
+    transition: .7s;
+}
+
+.destination-card:hover::before {
+    transform: translateX(100%);
+}
+
+.destination-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow:
+        0 0 0 1px var(--gold),
+        0 20px 60px rgba(0,0,0,.6),
+        0 0 40px rgba(246,196,83,.18);
+}
+
+.card-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.card-city {
+    font-family: "Cinzel", serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--cream);
+}
+
+.card-route {
+    min-height: 45px;
+    margin: 10px 0 20px;
+    color: var(--light-gold);
+    font-size: 13px;
+}
+
+.card-price {
+    color: var(--gold);
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.card-note {
+    margin-top: 8px;
+    font-size: 11px;
+    color: rgba(255,255,255,.55);
+}
+
+.card-button {
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+    padding: 12px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    color: var(--gold);
+    font-weight: 700;
+    transition: .3s;
+}
+
+.destination-card:hover .card-button {
+    background: var(--gold);
+    color: var(--deep-red);
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0,0,0,.8);
+    backdrop-filter: blur(8px);
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.modal {
+    width: min(480px, 100%);
+    padding: 45px 30px 30px;
+    text-align: center;
+    border: 1px solid var(--gold);
+    border-radius: 25px;
+    background:
+        radial-gradient(circle at top, rgba(180,0,0,.9), rgba(30,0,0,.98));
+    box-shadow:
+        0 0 50px rgba(246,196,83,.15),
+        0 30px 100px rgba(0,0,0,.8);
+    animation: modalPop .35s ease;
+}
+
+@keyframes modalPop {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.modal-dragon {
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.modal h2 {
+    font-family: "Cinzel", serif;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.modal p {
+    line-height: 1.7;
+    color: var(--cream);
+}
+
+.modal-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.modal-btn {
+    min-width: 120px;
+    padding: 12px 20px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--gold);
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.modal-btn:hover {
+    background: var(--gold);
+    color: var(--deep-red);
+}
+
+.modal-btn.yes {
+    background: var(--gold);
+    color: var(--deep-red);
+}
+
+.modal-btn.yes:hover {
+    box-shadow: 0 0 25px rgba(246,196,83,.7);
+}
+
+/* =========================
+   BEIJING PAGE
+========================= */
+
+.itinerary-container {
+    width: min(1100px, 100%);
+    margin: auto;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    padding: 10px 18px;
+    border: 1px solid rgba(246,196,83,.6);
+    border-radius: 30px;
+    background: rgba(0,0,0,.2);
+    color: var(--gold);
+    font-family: inherit;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.back-btn:hover {
+    background: var(--gold);
+    color: var(--deep-red);
+}
+
+.itinerary-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(35px, 7vw, 80px) 25px;
+    text-align: center;
+    border: 1px solid rgba(246,196,83,.5);
+    border-radius: 25px;
+    background:
+        linear-gradient(rgba(50,0,0,.75), rgba(50,0,0,.92)),
+        radial-gradient(circle at 50% 0%, rgba(246,196,83,.15), transparent 40%);
+    box-shadow: 0 25px 80px rgba(0,0,0,.5);
+}
+
+.itinerary-hero::before {
+    content: "🐉";
+    position: absolute;
+    left: -40px;
+    bottom: -70px;
+    font-size: 250px;
+    opacity: .12;
+    transform: rotate(-15deg);
+}
+
+.hero-small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.itinerary-hero h1 {
+    margin: 15px auto;
+    max-width: 850px;
+    font-family: "Cinzel", serif;
+    font-size: clamp(28px, 5vw, 62px);
+    line-height: 1.2;
+}
+
+.price-box {
+    display: inline-block;
+    margin: 15px 0;
+    padding: 12px 25px;
+    border: 1px solid var(--gold);
+    border-radius: 50px;
+    color: var(--gold);
+    font-size: clamp(17px, 2vw, 24px);
+    font-weight: 800;
+    background: rgba(0,0,0,.25);
+}
+
+.signature {
+    margin-top: 20px;
+    font-family: "Noto Serif SC", serif;
+    color: var(--light-gold);
+    font-size: clamp(17px, 2vw, 24px);
+    line-height: 1.8;
+}
+
+/* =========================
+   ACCORDION
+========================= */
+
+.section-title {
+    margin: 45px 0 20px;
+    font-family: "Cinzel", serif;
+    color: var(--gold);
+    font-size: clamp(24px, 4vw, 38px);
+    text-align: center;
+}
+
+.accordion {
+    display: grid;
+    gap: 15px;
+}
+
+.accordion-item {
+    overflow: hidden;
+    border: 1px solid rgba(246,196,83,.35);
+    border-radius: 16px;
+    background: rgba(70,0,0,.6);
+    transition: .3s;
+}
+
+.accordion-item:hover {
+    border-color: rgba(246,196,83,.8);
+}
+
+.accordion-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px;
+    border: none;
+    background: transparent;
+    color: var(--cream);
+    font-family: inherit;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.accordion-header .plus {
+    min-width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    color: var(--gold);
+    font-size: 22px;
+    transition: .3s;
+}
+
+.accordion-item.open .plus {
+    transform: rotate(45deg);
+    background: var(--gold);
+    color: var(--deep-red);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .5s ease;
+}
+
+.accordion-inner {
+    padding: 0 22px 25px;
+    color: rgba(255,247,223,.9);
+    line-height: 1.8;
+}
+
+/* =========================
+   CONTENT STYLES
+========================= */
+
+.date-columns {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.date-card {
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(246,196,83,.25);
+    background: rgba(0,0,0,.2);
+}
+
+.date-card h3 {
+    color: var(--gold);
+    font-family: "Cinzel", serif;
+    margin-bottom: 15px;
+}
+
+.date-card p {
+    margin: 8px 0;
+}
+
+.highlight {
+    color: var(--gold);
+    font-weight: 700;
+}
+
+.inclusion-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.inclusion {
+    padding: 14px;
+    border-left: 3px solid var(--gold);
+    background: rgba(0,0,0,.18);
+    border-radius: 0 8px 8px 0;
+}
+
+.day-title {
+    color: var(--gold);
+    font-family: "Cinzel", serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.day-block {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(246,196,83,.15);
+}
+
+.day-block:last-child {
+    border-bottom: none;
+}
+
+.day-block ul {
+    padding-left: 20px;
+}
+
+.day-block li {
+    margin: 6px 0;
+}
+
+.note-box {
+    margin-top: 35px;
+    padding: 25px;
+    border: 1px solid rgba(246,196,83,.5);
+    border-radius: 15px;
+    background: rgba(0,0,0,.35);
+    color: rgba(255,247,223,.8);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.note-box strong {
+    color: var(--gold);
+}
+
+.footer {
+    padding-top: 40px;
+    text-align: center;
+    color: rgba(255,255,255,.45);
+    font-size: 12px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+    .destination-grid,
+    .date-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        min-height: 260px;
+    }
+
+    .dragon-banner::before,
+    .dragon-banner::after {
+        opacity: .45;
+        font-size: 40px;
+    }
+
+    .inclusion-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .page {
+        padding: 18px 12px 40px;
+    }
+
+    .dragon-banner {
+        padding: 25px 5px;
+    }
+
+    .modal {
+        padding: 35px 20px 25px;
+    }
+
+    .modal-actions {
+        flex-direction: column;
+    }
+
+    .modal-btn {
+        width: 100%;
+    }
+}
+</style>
 </head>
+
 <body>
-<div class="autumn-card">
 
-    <!-- HEADER -->
-    <div class="header">
-        <div>
-            <h1>🍁 DIY JAPAN<br>LAND ARRANGEMENT 🍁</h1>
-            <div class="grace-badge">✨ by Grace (@theGFsadvise) ✨</div>
-            <div class="pax-badge"><i class="fas fa-users"></i> 3 pax · autumn 2026</div>
+<!-- Floating gold particles -->
+<div class="particles" id="particles"></div>
+
+
+<!-- ========================================
+     PAGE 1 - DESTINATION SELECTION
+======================================== -->
+<section class="page active" id="homePage">
+
+    <div class="invite-wrapper">
+
+        <div class="top-symbol">龍</div>
+
+        <div class="dragon-banner">
+            <p class="kicker">THE YEAR OF THE JOURNEY</p>
+
+            <h1 class="main-title">
+                RED DRAGON
+                <span class="year">CHINA 2027</span>
+            </h1>
         </div>
-        <div class="price-chip"><i class="fas fa-tag"></i> ₱50,000/pax*</div>
-    </div>
 
-    <!-- HOTEL APA Asakusa-Ekimae -->
-    <div class="hotel-info">
-        <i class="fas fa-hotel fa-2x"></i> APA Hotel Asakusa-Ekimae · 7 nights (Oct 9–16)
-    </div>
-
-    <!-- Click Hint -->
-    <div class="click-hint">
-        <i class="fas fa-hand-pointer"></i> Click on any day to view the full itinerary
-    </div>
-
-    <!-- ===== DAY CARDS (Date first, then Label) ===== -->
-
-    <!-- DAY 1 – Friday, Oct 9, 2026 · Arrival -->
-    <div class="day-tile" onclick="openModal('modal-day1')">
-        <div class="day-header">
-            <span class="day-badge">DAY 1</span>
-            <span class="day-date">Friday, Oct 9, 2026</span>
-            <span class="day-label"><i class="fas fa-plane-arrival"></i> Arrival</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        <div class="tagline">
+            The dragon has awakened... <strong>Where shall our journey begin?</strong><br>
+            Choose your China 2027 adventure.
         </div>
-    </div>
 
-    <!-- DAY 2 – Saturday, Oct 10, 2026 · SHIBUYA SKY -->
-    <div class="day-tile" onclick="openModal('modal-day2')">
-        <div class="day-header">
-            <span class="day-badge">DAY 2</span>
-            <span class="day-date">Saturday, Oct 10, 2026</span>
-            <span class="day-label"><i class="fas fa-building"></i> SHIBUYA SKY</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        <h2 class="choice-title">SELECT YOUR DESTINATION</h2>
+
+        <div class="destination-grid">
+
+            <!-- BEIJING -->
+            <div class="destination-card" onclick="openBeijing()">
+                <span class="card-icon">🏯</span>
+                <h3 class="card-city">BEIJING</h3>
+                <p class="card-route">
+                    The Forbidden City • Great Wall • Temple of Heaven
+                </p>
+                <div class="card-price">₱35,000*</div>
+                <div class="card-note">Estimated travel package budget</div>
+                <div class="card-button">ENTER BEIJING →</div>
+            </div>
+
+            <!-- BEIJING - SHANGHAI -->
+            <div class="destination-card" onclick="openChinaRoute()">
+                <span class="card-icon">🐉</span>
+                <h3 class="card-city">BEIJING – SHANGHAI</h3>
+                <p class="card-route">
+                    Great Wall • Beijing • Shanghai • Two incredible cities
+                </p>
+                <div class="card-price">₱65,000*</div>
+                <div class="card-note">Estimated travel package budget</div>
+                <div class="card-button">CHOOSE THE FULL JOURNEY →</div>
+            </div>
+
+            <!-- SHANGHAI -->
+            <div class="destination-card" onclick="askShanghai()">
+                <span class="card-icon">🏙️</span>
+                <h3 class="card-city">SHANGHAI</h3>
+                <p class="card-route">
+                    The Bund • Modern China • City Lights
+                </p>
+                <div class="card-price">₱35,000*</div>
+                <div class="card-note">Estimated travel package budget</div>
+                <div class="card-button">ENTER SHANGHAI →</div>
+            </div>
+
         </div>
-    </div>
 
-    <!-- DAY 3 – Sunday, Oct 11, 2026 · Disneyland Adventure -->
-    <div class="day-tile" onclick="openModal('modal-day3')">
-        <div class="day-header">
-            <span class="day-badge">DAY 3</span>
-            <span class="day-date">Sunday, Oct 11, 2026</span>
-            <span class="day-label"><i class="fas fa-castle"></i> Disneyland Adventure</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        <div class="footer">
+            🐉 CHINA 2027 • FOLLOW THE DRAGON • CREATE MEMORIES
         </div>
-    </div>
 
-    <!-- DAY 4 – Monday, Oct 12, 2026 · Nikko Day Trip -->
-    <div class="day-tile" onclick="openModal('modal-day4')">
-        <div class="day-header">
-            <span class="day-badge">DAY 4</span>
-            <span class="day-date">Monday, Oct 12, 2026</span>
-            <span class="day-label"><i class="fas fa-mountain"></i> Nikko Day Trip</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+    </div>
+</section>
+
+
+<!-- ========================================
+     PAGE 2 - BEIJING ITINERARY
+======================================== -->
+<section class="page" id="beijingPage">
+
+    <div class="itinerary-container">
+
+        <button class="back-btn" onclick="goHome()">
+            ← BACK TO DESTINATIONS
+        </button>
+
+        <div class="itinerary-hero">
+            <p class="hero-small">2027 TRAVEL DATES</p>
+
+            <h1>5D4N BEIJING TOUR PACKAGE VIA PAL!</h1>
+
+            <div class="price-box">
+                Price for as low as ₱32,888/person only!
+            </div>
+
+            <p class="signature">
+                Travel period: Jan–Jun 2027<br>
+                <span style="font-size:.75em;">Selected Dates</span>
+                <br><br>
+                <strong>𝑊𝑒 𝑃𝑙𝑎𝑛. 𝑌𝑜𝑢 𝑅𝑒𝑙𝑎𝑥.</strong><br>
+                𝑌𝑜𝑢𝑟 𝑗𝑜𝑢𝑟𝑛𝑒𝑦, 𝑜𝑢𝑟 𝑒𝑥𝑝𝑒𝑟𝑡𝑖𝑠𝑒.
+            </p>
         </div>
-    </div>
 
-    <!-- DAY 5 – Tuesday, Oct 13, 2026 · Mt Fuji Tour -->
-    <div class="day-tile" onclick="openModal('modal-day5')">
-        <div class="day-header">
-            <span class="day-badge">DAY 5</span>
-            <span class="day-date">Tuesday, Oct 13, 2026</span>
-            <span class="day-label"><i class="fas fa-fuji"></i> Mt Fuji Tour</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+
+        <h2 class="section-title">EXPLORE THE JOURNEY</h2>
+
+        <div class="accordion">
+
+            <!-- TRAVEL DATES -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>📅 2027 TRAVEL DATES</span>
+                    <span class="plus">+</span>
+                </button>
+
+                <div class="accordion-content">
+                    <div class="accordion-inner">
+
+                        <div class="date-columns">
+
+                            <div class="date-card">
+                                <h3>❄️ WINTER SKI ITINERARY</h3>
+                                <p class="highlight">₱35,888</p>
+
+                                <p>• Jan 8–12</p>
+                                <p>• Jan 10–14</p>
+                                <p>• Jan 15–19</p>
+                                <p>• Jan 22–26</p>
+                                <p>• Jan 29–Feb 2</p>
+                                <p>• Jan 31–Feb 4</p>
+                                <p>• Feb 12–16</p>
+                            </div>
+
+                            <div class="date-card">
+                                <h3>🏯 STANDARD ITINERARY</h3>
+                                <p class="highlight">₱32,888</p>
+
+                                <p>• Feb 19–23</p>
+                                <p>• Mar 5–9</p>
+                                <p>• Mar 12–16</p>
+                                <p>• Mar 19–23</p>
+                                <p>• Mar 26–30</p>
+                                <p>• Apr 9–13 – <strong style="color:#ff8c8c;">SOLD OUT!</strong></p>
+                                <p>• Apr 16–20</p>
+                                <p>• Apr 23–27</p>
+                                <p>• May 7–11</p>
+                                <p>• May 14–18</p>
+                                <p>• May 21–25</p>
+                                <p>• May 28–Jun 1</p>
+                                <p>• Jun 4–8</p>
+                                <p>• Jun 18–22</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- INCLUSIONS -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>✦ PACKAGE INCLUSIONS</span>
+                    <span class="plus">+</span>
+                </button>
+
+                <div class="accordion-content">
+                    <div class="accordion-inner">
+
+                        <div class="inclusion-grid">
+                            <div class="inclusion">✈️ Roundtrip airfare via PAL</div>
+                            <div class="inclusion">🧳 7kgs hand carry + 23kgs check-in baggage</div>
+                            <div class="inclusion">🚐 Roundtrip airport transfers</div>
+                            <div class="inclusion">🏨 Hotel accommodation based on 4★ local category</div>
+                            <div class="inclusion">🗣️ English-speaking guides</div>
+                            <div class="inclusion">🍽️ Meals, tours and transfers as per itinerary</div>
+                            <div class="inclusion">📄 Group Visa</div>
+                            <div class="inclusion">🙏 Tipping</div>
+                            <div class="inclusion">⛽ Fuel surcharge</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- EXCLUSIONS -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>✕ PACKAGE EXCLUSIONS</span>
+                    <span class="plus">+</span>
+                </button>
+
+                <div class="accordion-content">
+                    <div class="accordion-inner">
+                        <div class="inclusion">
+                            🇵🇭 PH Travel Tax
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- WINTER SKI ITINERARY -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>❄️ WINTER SKI ITINERARY — DAY BY DAY</span>
+                    <span class="plus">+</span>
+                </button>
+
+                <div class="accordion-content">
+                    <div class="accordion-inner">
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 1: DEPARTURE MANILA (L)</h3>
+                            <p><strong>PR358 MNL–PEK 0710–1155</strong></p>
+                            <ul>
+                                <li>Arrive at Beijing airport and meet the guide</li>
+                                <li>Tiananmen Square</li>
+                                <li>Wangfujing Street</li>
+                                <li>Chinese Medicine Shop</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 2: BEIJING (BLD)</h3>
+                            <ul>
+                                <li>Jade Shop</li>
+                                <li><strong>Juyong Guan Great Wall 🐉</strong></li>
+                                <li>Skiing experience at the ski resort</li>
+                                <li>Includes 2 hours of skiing, skis, poles and boots</li>
+                                <li>Tea Shop</li>
+                                <li>Outlook of Bird's Nest and Water Cube</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 3: BEIJING (BLD)</h3>
+                            <ul>
+                                <li>Jewelry Shop</li>
+                                <li>The Forbidden City</li>
+                                <li>Temple of Heaven</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 4: FREE & EASY BEIJING (B)</h3>
+                            <ul>
+                                <li>Free & Easy or avail of an optional tour</li>
+                                <li><strong>Optional Tour 1: Universal Studios</strong> — Minimum 4 guests</li>
+                                <li>Includes entrance ticket, roundtrip transfers and guide assistance during check-in</li>
+                                <li><strong>Optional Tour 2: Pop Mart City</strong> — Minimum 10 guests</li>
+                                <li>Includes entrance ticket, roundtrip transfers and guide assistance during check-in</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 5: DEPARTURE BEIJING (B)</h3>
+                            <ul>
+                                <li>Check out from the hotel</li>
+                                <li>Free time for leisure until transfer to the airport</li>
+                                <li><strong>PR359 PEK–MNL 1255–1800</strong></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- STANDARD ITINERARY -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>🏯 STANDARD ITINERARY — DAY BY DAY</span>
+                    <span class="plus">+</span>
+                </button>
+
+                <div class="accordion-content">
+                    <div class="accordion-inner">
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 1: DEPARTURE MANILA (L)</h3>
+                            <p><strong>PR358 MNL–PEK 0710–1155</strong></p>
+                            <ul>
+                                <li>Arrive at Beijing airport and meet the tour guide</li>
+                                <li>Temple of Heaven</li>
+                                <li>Free shopping at Qianmen Street</li>
+                                <li>Tea Shop</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 2: BEIJING (BLD)</h3>
+                            <ul>
+                                <li><strong>🏯 GREAT WALL — OUR MAIN GOAL! 🐉</strong></li>
+                                <li>Outlook of Bird's Nest and Water Cube</li>
+                                <li>Traditional Chinese Clothes Experience</li>
+                                <li>Chinese Medicine Shop</li>
+                                <li>Jade Shop</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 3: BEIJING (BLD)</h3>
+                            <ul>
+                                <li>Tiananmen Square</li>
+                                <li>The Forbidden City</li>
+                                <li>Shopping and night market time at Wangfujing Street</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 4: FREE & EASY BEIJING (B)</h3>
+                            <ul>
+                                <li>Free & Easy or avail of an optional tour</li>
+                                <li><strong>Optional Tour 1: Universal Studios</strong> — Minimum 4 guests</li>
+                                <li>Includes entrance ticket, roundtrip transfers and guide service assistance during check-in</li>
+                                <li><strong>Optional Tour 2:</strong> Beijing Zoo, Summer Palace, Shopping at Nangluoguxiang, Shichahai Hutong Scenic Spot</li>
+                                <li>Minimum 10 guests</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-block">
+                            <h3 class="day-title">DAY 5: DEPARTURE BEIJING (B)</h3>
+                            <ul>
+                                <li>Check out from the hotel</li>
+                                <li>Free time for leisure until transfer to the airport</li>
+                                <li><strong>ETD: PR359 PEK–MNL 1255–1800</strong></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
         </div>
-    </div>
 
-    <!-- DAY 6 – Wednesday, Oct 14, 2026 · Kimi No Nawa Pilgrimage -->
-    <div class="day-tile" onclick="openModal('modal-day6')">
-        <div class="day-header">
-            <span class="day-badge">DAY 6</span>
-            <span class="day-date">Wednesday, Oct 14, 2026</span>
-            <span class="day-label"><i class="fas fa-film"></i> Kimi No Nawa Pilgrimage</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+
+        <div class="note-box">
+            <strong>IMPORTANT RATE NOTICE</strong><br>
+            *Quoted amount from 𝘋𝘈𝘡 𝘛𝘳𝘢𝘷𝘦𝘭 𝘢𝘯𝘥 𝘛𝘰𝘶𝘳𝘴
+            (𝘌𝘴𝘵. 2016) based on twin-sharing accommodation.
+            Rates are subject to change depending on availability and the
+            selected travel date.
         </div>
-    </div>
 
-    <!-- DAY 7 – Thursday, Oct 15, 2026 · Asakusa Historical Tour -->
-    <div class="day-tile" onclick="openModal('modal-day7')">
-        <div class="day-header">
-            <span class="day-badge">DAY 7</span>
-            <span class="day-date">Thursday, Oct 15, 2026</span>
-            <span class="day-label"><i class="fas fa-temple"></i> Asakusa Historical Tour</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        <div class="footer">
+            🐉 RED DRAGON CHINA 2027 🐉<br>
+            THE GREAT WALL IS CALLING!
         </div>
+
     </div>
+</section>
 
-    <!-- DAY 8 – Friday, Oct 16, 2026 · Departure -->
-    <div class="day-tile" onclick="openModal('modal-day8')">
-        <div class="day-header">
-            <span class="day-badge">DAY 8</span>
-            <span class="day-date">Friday, Oct 16, 2026</span>
-            <span class="day-label"><i class="fas fa-plane-departure"></i> Departure</span>
-            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
-        </div>
-    </div>
 
-    <!-- FOOTER -->
-    <div class="footer-modern">
-        <span class="footer-note"><i class="fas fa-leaf"></i> *rate may change without notice · 50k PHP est. per person · 3 pax sharing · autumn 2026 🍂</span>
-        <span class="footer-handle">@theGFsadvise</span>
-    </div>
+<!-- ========================================
+     SHANGHAI CONFIRMATION MODAL
+======================================== -->
+<div class="modal-overlay" id="shanghaiModal">
+    <div class="modal">
+        <div class="modal-dragon">🐉</div>
+        <h2>ARE YOU SURE?</h2>
+        <p>
+            Shanghai is beautiful... but are you sure this is the journey
+            you want to choose?
+        </p>
 
-</div> <!-- end autumn-card -->
-
-<!-- ============================================================ -->
-<!-- MODALS -->
-<!-- ============================================================ -->
-
-<!-- MODAL DAY 1 -->
-<div class="modal-overlay" id="modal-day1" onclick="closeModalOutside(event, 'modal-day1')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 1 · Friday, Oct 9, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day1')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="time-activity-row"><span class="time-badge">7:30 AM</span> <span class="activity-text"><i class="fas fa-suitcase"></i> NAIA Airport Baggage Checkin</span></div>
-            <div class="time-activity-row"><span class="time-badge">11:00 AM</span> <span class="activity-text"><i class="fas fa-plane-departure"></i> Boarding · Departure @ 12:15 PM</span></div>
-            <div class="time-activity-row"><span class="time-badge">6:00 PM</span> <span class="activity-text"><i class="fas fa-plane-arrival"></i> Arrival Narita @ 6:00 PM</span></div>
-            <div class="time-activity-row"><span class="time-badge">9:00 PM</span> <span class="activity-text"><i class="fas fa-key"></i> Hotel Check-in (APA Hotel Asakusa-Ekimae)</span></div>
-            <div class="alert-note"><i class="fas fa-utensils"></i> Asakusa: Nakamise-dori, melon pan, ningyo-yaki</div>
+        <div class="modal-actions">
+            <button class="modal-btn" onclick="closeShanghai()">NO</button>
+            <button class="modal-btn yes" onclick="shanghaiYes()">YES</button>
         </div>
     </div>
 </div>
 
-<!-- MODAL DAY 2 -->
-<div class="modal-overlay" id="modal-day2" onclick="closeModalOutside(event, 'modal-day2')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 2 · Saturday, Oct 10, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day2')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="shibuya-section">
-                <div class="shibuya-title"><i class="fas fa-building"></i> SHIBUYA SKY</div>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">5:00 AM</span> <span class="activity-text"><i class="fas fa-bell"></i> WAKE UP TIME</span></div>
-            <div class="time-activity-row">
-                <span class="time-badge">6:00 AM</span>
-                <span class="activity-text">
-                    <i class="fas fa-train"></i>
-                    <a href="https://www.google.com/maps/dir/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12-16+Komagata,+Taito+City,+Tokyo+111-0043,+Japan/Hachiko+Statue,+2+Chome-1+Dogenzaka,+Shibuya,+Tokyo+150-0043,+Japan/@35.6645356,139.7086363,14469m/am=t/data=!3m2!1e3!5s0x60188b7b9c819b61:0x92144cdf397130f5!4m19!4m18!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!1m5!1m1!1s0x60188b57efbd57c7:0x217e9d9fe306fba!2m2!1d139.7006293!2d35.6590579!2m3!6e0!7e2!8j1773036000!3e3!5i1?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDEyMC4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Hotel going to Shibuya</a>
-                </span>
-            </div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-crosshairs"></i> Shibuya Scramble Crossing</span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-dog"></i> Hachiko Statue</span></div>
-            <div class="time-activity-row"><span class="time-badge">8:00 AM</span> <span class="activity-text"><i class="fas fa-coffee"></i> Coffee at Starbucks Shibuya</span></div>
-            <div class="time-activity-row">
-                <span class="time-badge"></span>
-                <span class="activity-text">
-                    <i class="fas fa-tree"></i>
-                    <a href="https://www.google.com/maps/dir/Shibuya+Scramble+Square,+2+Chome-24-12+Shibuya,+Tokyo+150-0002,+Japan/Hachiko+Statue,+2+Chome-1+Dogenzaka,+Shibuya,+Tokyo+150-0043,+Japan/Starbucks+Coffee+-+Shibuya+Tsutaya,+6QFRONT+2F+5+Chome-1-21+Udagawacho,+Shibuya,+Tokyo+150-0042,+Japan/Yoyogi+Park,+2-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-0052,+Japan/Cherry+Blossoms+Garden,+Japan,+%E3%80%92151-0052+Tokyo,+Shibuya,+Yoyogikamizonocho,+2,+%E7%A5%9E%E5%8D%97%EF%BC%92%E4%B8%81%E7%9B%AE/Yoyogi+Park+Clock+Tower,+2-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-0052,+Japan/Meiji+Jingu,+1-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-8557,+Japan/Takeshita+St,+1-ch%C5%8Dme+Jing%C5%ABmae,+Shibuya,+Tokyo+150-0001,+Japan/@35.6674176,139.6896506,3830m/data=!3m3!1e3!4b1!5s0x60188ca81a158b2f:0x9070f25ce2bc2f7b!4m50!4m49!1m5!1m1!1s0x60188b8427e1c0b1:0x78f6e23397061d6f!2m2!1d139.7022621!2d35.6584638!1m5!1m1!1s0x60188b57efbd57c7:0x217e9d9fe306fba!2m2!1d139.7006293!2d35.6590579!1m5!1m1!1s0x60188ca8194a6235:0x7e2eef92f5e67266!2m2!1d139.7004154!2d35.6598098!1m5!1m1!1s0x60188cb479620a33:0x34bcc78ce7f8bf3e!2m2!1d139.6949656!2d35.6700649!1m5!1m1!1s0x60188cb3b9275a85:0x15560143c65670f5!2m2!1d139.6947382!2d35.6694283!1m5!1m1!1s0x60188cb01936530f:0x93dcfb878a734199!2m2!1d139.7007898!2d35.6690816!1m5!1m1!1s0x60188cb79a4c26e5:0x8fca893849103f73!2m2!1d139.6993259!2d35.6763976!1m5!1m1!1s0x60188cbaf1de5995:0xc2becc88ea4e7eb5!2m2!1d139.7051821!2d35.6710335!3e2?entry=ttu&g_ep=EgoyMDI2MDgwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">Yoyogi Park</a>
-                    <span class="extra-route-note"><i class="fas fa-route"></i> optional</span>
-                </span>
-            </div>
-            <div class="time-activity-row">
-                <span class="time-badge"></span>
-                <span class="activity-text">
-                    <i class="fas fa-temple"></i>
-                    <a href="https://www.google.com/maps/dir/Shibuya+Scramble+Square,+2+Chome-24-12+Shibuya,+Tokyo+150-0002,+Japan/Hachiko+Statue,+2+Chome-1+Dogenzaka,+Shibuya,+Tokyo+150-0043,+Japan/Starbucks+Coffee+-+Shibuya+Tsutaya,+6QFRONT+2F+5+Chome-1-21+Udagawacho,+Shibuya,+Tokyo+150-0042,+Japan/Yoyogi+Park,+2-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-0052,+Japan/Cherry+Blossoms+Garden,+Japan,+%E3%80%92151-0052+Tokyo,+Shibuya,+Yoyogikamizonocho,+2,+%E7%A5%9E%E5%8D%97%EF%BC%92%E4%B8%81%E7%9B%AE/Yoyogi+Park+Clock+Tower,+2-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-0052,+Japan/Meiji+Jingu,+1-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-8557,+Japan/Takeshita+St,+1-ch%C5%8Dme+Jing%C5%ABmae,+Shibuya,+Tokyo+150-0001,+Japan/@35.6674176,139.6896506,3830m/data=!3m3!1e3!4b1!5s0x60188ca81a158b2f:0x9070f25ce2bc2f7b!4m50!4m49!1m5!1m1!1s0x60188b8427e1c0b1:0x78f6e23397061d6f!2m2!1d139.7022621!2d35.6584638!1m5!1m1!1s0x60188b57efbd57c7:0x217e9d9fe306fba!2m2!1d139.7006293!2d35.6590579!1m5!1m1!1s0x60188ca8194a6235:0x7e2eef92f5e67266!2m2!1d139.7004154!2d35.6598098!1m5!1m1!1s0x60188cb479620a33:0x34bcc78ce7f8bf3e!2m2!1d139.6949656!2d35.6700649!1m5!1m1!1s0x60188cb3b9275a85:0x15560143c65670f5!2m2!1d139.6947382!2d35.6694283!1m5!1m1!1s0x60188cb01936530f:0x93dcfb878a734199!2m2!1d139.7007898!2d35.6690816!1m5!1m1!1s0x60188cb79a4c26e5:0x8fca893849103f73!2m2!1d139.6993259!2d35.6763976!1m5!1m1!1s0x60188cbaf1de5995:0xc2becc88ea4e7eb5!2m2!1d139.7051821!2d35.6710335!3e2?entry=ttu&g_ep=EgoyMDI2MDgwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">Meiji Jingu</a>
-                    <span class="extra-route-note"><i class="fas fa-route"></i> optional</span>
-                </span>
-            </div>
-            <div class="time-activity-row">
-                <span class="time-badge"></span>
-                <span class="activity-text">
-                    <i class="fas fa-shopping-bag"></i>
-                    <a href="https://www.google.com/maps/dir/Shibuya+Scramble+Square,+2+Chome-24-12+Shibuya,+Tokyo+150-0002,+Japan/Hachiko+Statue,+2+Chome-1+Dogenzaka,+Shibuya,+Tokyo+150-0043,+Japan/Starbucks+Coffee+-+Shibuya+Tsutaya,+6QFRONT+2F+5+Chome-1-21+Udagawacho,+Shibuya,+Tokyo+150-0042,+Japan/Yoyogi+Park,+2-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-0052,+Japan/Cherry+Blossoms+Garden,+Japan,+%E3%80%92151-0052+Tokyo,+Shibuya,+Yoyogikamizonocho,+2,+%E7%A5%9E%E5%8D%97%EF%BC%92%E4%B8%81%E7%9B%AE/Yoyogi+Park+Clock+Tower,+2-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-0052,+Japan/Meiji+Jingu,+1-1+Yoyogikamizonocho,+Shibuya,+Tokyo+151-8557,+Japan/Takeshita+St,+1-ch%C5%8Dme+Jing%C5%ABmae,+Shibuya,+Tokyo+150-0001,+Japan/@35.6674176,139.6896506,3830m/data=!3m3!1e3!4b1!5s0x60188ca81a158b2f:0x9070f25ce2bc2f7b!4m50!4m49!1m5!1m1!1s0x60188b8427e1c0b1:0x78f6e23397061d6f!2m2!1d139.7022621!2d35.6584638!1m5!1m1!1s0x60188b57efbd57c7:0x217e9d9fe306fba!2m2!1d139.7006293!2d35.6590579!1m5!1m1!1s0x60188ca8194a6235:0x7e2eef92f5e67266!2m2!1d139.7004154!2d35.6598098!1m5!1m1!1s0x60188cb479620a33:0x34bcc78ce7f8bf3e!2m2!1d139.6949656!2d35.6700649!1m5!1m1!1s0x60188cb3b9275a85:0x15560143c65670f5!2m2!1d139.6947382!2d35.6694283!1m5!1m1!1s0x60188cb01936530f:0x93dcfb878a734199!2m2!1d139.7007898!2d35.6690816!1m5!1m1!1s0x60188cb79a4c26e5:0x8fca893849103f73!2m2!1d139.6993259!2d35.6763976!1m5!1m1!1s0x60188cbaf1de5995:0xc2becc88ea4e7eb5!2m2!1d139.7051821!2d35.6710335!3e2?entry=ttu&g_ep=EgoyMDI2MDgwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">Takeshita Street</a>
-                    <span class="extra-route-note"><i class="fas fa-route"></i> optional</span>
-                </span>
-            </div>
-            <div class="time-activity-row">
-                <span class="time-badge">1:00 PM</span>
-                <span class="activity-text">
-                    <i class="fas fa-undo-alt"></i>
-                    <a href="https://www.google.com/maps/dir/Shibuya+Parco,+%E6%B8%8B%E8%B0%B7%E3%83%91%E3%83%AB%E3%82%B3%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF%E3%83%93%E3%83%AB+B1-10%E9%9A%8E+15-1+Udagawacho,+Shibuya,+Tokyo+150-8377,+Japan/Takeshita+St,+1-ch%C5%8Dme+Jing%C5%ABmae,+Shibuya,+Tokyo+150-0001,+Japan/@35.6587298,139.6951642,1398m/am=t/data=!3m1!1e3!4m18!4m17!1m5!1m1!1s0x60188ca8e2fe2173:0x1adbb1909538391b!2m2!1d139.6987767!2d35.6620484!1m5!1m1!1s0x60188cbaf1de5995:0xc2becc88ea4e7eb5!2m2!1d139.7051821!2d35.6710335!2m3!6e0!7e2!8j1772717400!5i1?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Back to Shibuya</a>
-                </span>
-            </div>
-            <div class="time-activity-row">
-                <span class="time-badge"></span>
-                <span class="activity-text">
-                    <i class="fas fa-store"></i>
-                    <a href="https://www.youtube.com/watch?v=3X1LaxeJBnc" target="_blank" class="video-link">📺 Shibuya Parco (video)</a>
-                </span>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">4:00 PM</span> <span class="activity-text"><i class="fas fa-building"></i> Shibuya Scramble Square</span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-eye"></i> Shibuya Sky</span></div>
-            <div class="time-activity-row">
-                <span class="time-badge"></span>
-                <span class="activity-text">
-                    <i class="fas fa-train"></i>
-                    <a href="https://www.google.com/maps/dir/Shibuya+Scramble+Square,+2+Chome-24-12+Shibuya,+Tokyo+150-0002,+Japan/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12-16+Komagata,+Taito+City,+Tokyo+111-0043,+Japan/@35.6645841,139.6746477,30644m/data=!3m1!1e3!4m14!4m13!1m5!1m1!1s0x60188b8427e1c0b1:0x78f6e23397061d6f!2m2!1d139.7022621!2d35.6584638!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!3e3?entry=ttu&g_ep=EgoyMDI2MDgwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">Shibuya going to Hotel</a>
-                </span>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">8:00 PM</span> <span class="activity-text"><i class="fas fa-hotel"></i> Back to Hotel</span></div>
-            <div class="alert-note"><i class="fas fa-camera"></i> Don't miss the iconic Shibuya crossing view from Shibuya Sky! 📸</div>
+
+<!-- ========================================
+     GREAT WALL MODAL
+======================================== -->
+<div class="modal-overlay" id="greatWallModal">
+    <div class="modal">
+        <div class="modal-dragon">🏯🐉</div>
+        <h2>OOPS! 😄</h2>
+        <p>
+            Sorry, our goal is to go to the
+            <strong style="color:#f6c453;">GREAT WALL</strong>!<br><br>
+            Select the other options 😉
+        </p>
+
+        <div class="modal-actions">
+            <button class="modal-btn yes" onclick="closeGreatWall()">
+                GOT IT!
+            </button>
         </div>
     </div>
 </div>
 
-<!-- MODAL DAY 3 – Disneyland Adventure -->
-<div class="modal-overlay" id="modal-day3" onclick="closeModalOutside(event, 'modal-day3')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 3 · Sunday, Oct 11, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day3')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="disney-section">
-                <div class="disney-title"><i class="fas fa-castle"></i> Disneyland Adventure</div>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">5:00 AM</span> <span class="activity-text"><i class="fas fa-bell"></i> WAKE UP TIME</span></div>
-            <div class="time-activity-row">
-                <span class="time-badge">9:00 AM</span>
-                <span class="activity-text">
-                    <i class="fas fa-train"></i>
-                    <a href="https://www.google.com/maps/dir/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12+Komagata,+Taito+City,+Tokyo,+Japan/Tokyo+Disneyland,+1-1+Maihama,+Urayasu,+Chiba,+Japan/@35.701819,139.7903463,31094m/am=t/data=!3m1!1e3!4m22!4m21!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!1m5!1m1!1s0x60187d03114737b3:0xe4d93636d509d3cb!2m2!1d139.8803943!2d35.6328964!2m7!4e2!5e1!5e2!5e3!6e0!7e2!8j1772701200!3e3?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Commute to Disneyland</a>
-                </span>
-            </div>
-            <div class="time-activity-row">
-                <span class="time-badge"></span>
-                <span class="activity-text" style="justify-content: center;">
-                    <a href="https://www.klook.com/en-PH/activity/695-tokyo-disney-resort-1-day-pass-tokyo/?_currency=PHP&campaignid=22921369639&adgroupid=189831749488&targetid=kwd-308568079156&matchtype=e&device=c&creative=770418424781&extensionid=&keyword=disneysea%20tickets&loc_interest_ms=&loc_physical_ms=9060954&network=g&utm_content=campaignid_22921369639_adgroupid_189831749488&gad_source=1&gad_campaignid=22921369639&gbraid=0AAAAACa_CWw5Q-LixZWpTCwylQ74xOS8G&gclid=CjwKCAjwisnGBhAXEiwA0zEOR68SqAvcUefxis6_mns53E0Q7p7t-eT62LNHC_w8lloduFNdzCV3ZhoCf5QQAvD_BwE" target="_blank">
-                        <img src="https://res.klook.com/image/upload/u_activities:bzpnjvymuce1p6zzspd8,h_1.0,ar_960:460,c_scale,e_blur:10000/w_750,h_469,c_fill,q_85/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/bzpnjvymuce1p6zzspd8.webp" alt="Tokyo Disneyland" class="disney-img">
-                    </a>
-                </span>
-            </div>
-            <div class="time-activity-row" style="justify-content: center; border-bottom: none;">
-                <span class="activity-text" style="font-size: 0.9rem; color: #772f0e; justify-content: center;">
-                    <i class="fas fa-hand-pointer"></i> Click the image to book tickets on Klook
-                </span>
-            </div>
-            <div class="time-activity-row">
-                <span class="time-badge">9:00 PM</span>
-                <span class="activity-text">
-                    <i class="fas fa-hotel"></i>
-                    <a href="https://www.google.com/maps/dir/Tokyo+Disneyland,+1-1+Maihama,+Urayasu,+Chiba,+Japan/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12+Komagata,+Taito+City,+Tokyo,+Japan/@35.7018951,139.7876109,31094m/am=t/data=!3m1!1e3!4m22!4m21!1m5!1m1!1s0x60187d03114737b3:0xe4d93636d509d3cb!2m2!1d139.8803943!2d35.6328964!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!2m7!4e2!5e1!5e2!5e3!6e0!7e2!8j1772744400!3e3?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Back to Hotel</a>
-                </span>
-            </div>
-            <div class="alert-note"><i class="fas fa-castle"></i> Enjoy the magic of Tokyo Disneyland! 🏰✨</div>
-        </div>
-    </div>
-</div>
 
-<!-- MODAL DAY 4 -->
-<div class="modal-overlay" id="modal-day4" onclick="closeModalOutside(event, 'modal-day4')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 4 · Monday, Oct 12, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day4')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="time-activity-row"><span class="time-badge">6:00 AM</span> <span class="activity-text"><i class="fas fa-mountain"></i> Nikko Day Trip (Toshogu, Kegon)</span></div>
-            <div class="alert-note"><i class="fas fa-map"></i> Nikko: world heritage & autumn leaves</div>
-        </div>
-    </div>
-</div>
-
-<!-- MODAL DAY 5 – Mt Fuji Tour -->
-<div class="modal-overlay" id="modal-day5" onclick="closeModalOutside(event, 'modal-day5')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 5 · Tuesday, Oct 13, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day5')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="fuji-section">
-                <div class="fuji-title"><i class="fas fa-fuji"></i> Mt Fuji Tour</div>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">5:30 AM</span> <span class="activity-text"><i class="fas fa-bell"></i> WAKE UP TIME</span></div>
-            <div class="time-activity-row">
-                <span class="time-badge">7:00 AM</span>
-                <span class="activity-text">
-                    <i class="fas fa-train"></i>
-                    <a href="https://www.google.com/maps/dir/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12-16+Komagata,+Taito+City,+Tokyo+111-0043,+Japan/1-ch%C5%8Dme-9-1+Marunouchi,+Chiyoda+City,+Tokyo+100-6701,+Japan/@35.6933785,139.7373124,16979m/data=!3m1!1e3!4m14!4m13!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!1m5!1m1!1s0x60188bfea85c6919:0x1532fcced443d175!2m2!1d139.7691588!2d35.682111!3e3?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDgwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">Hotel to JR Tokyo Station</a>
-                </span>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">8:00 AM</span> <span class="activity-text"><i class="fas fa-bus"></i> Departure</span></div>
-            <div class="time-activity-row"><span class="time-badge">10:30 AM</span> <span class="activity-text"><i class="fas fa-mountain"></i> Arakurayama Sengen Park <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/aetyjas9q4xb8bnc94zr.jpg" alt="Arakurayama Sengen Park" class="activity-img" onclick="window.open('https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/aetyjas9q4xb8bnc94zr.jpg','_blank')"></span></div>
-            <div class="time-activity-row"><span class="time-badge">11:45 AM</span> <span class="activity-text"><i class="fas fa-clock"></i> Hikawa Clock Shop <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/ua8mo4xssczmobzkkmfk.jpg" alt="Hikawa Clock Shop" class="activity-img" onclick="window.open('https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/ua8mo4xssczmobzkkmfk.jpg','_blank')"></span></div>
-            <div class="time-activity-row"><span class="time-badge">12:05 PM</span> <span class="activity-text"><i class="fas fa-utensils"></i> Lunch Kin Fuji <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/v1744257673/tbzwj4jog2xuyadsxlwh.jpg" alt="Lunch Kin Fuji" class="activity-img" onclick="window.open('https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/v1744257673/tbzwj4jog2xuyadsxlwh.jpg','_blank')"></span></div>
-            <div class="time-activity-row"><span class="time-badge">12:35 PM</span> <span class="activity-text"><i class="fas fa-water"></i> Oshino Hakkai <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/pbrrrnbsqfpsavhvt3iy.jpg" alt="Oshino Hakkai" class="activity-img" onclick="window.open('https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/pbrrrnbsqfpsavhvt3iy.jpg','_blank')"></span></div>
-            <div class="time-activity-row"><span class="time-badge">2:30 PM</span> <span class="activity-text"><i class="fas fa-store"></i> Lawson Fujikawaguchiko Town Hall <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/uadmsqzja8cakc38qrlf.jpg" alt="Lawson" class="activity-img" onclick="window.open('https://res.klook.com/image/upload/fl_lossy.progressive,q_auto/c_fill,w_480/activities/uadmsqzja8cakc38qrlf.jpg','_blank')"></span></div>
-            <div class="time-activity-row"><span class="time-badge">3:20 PM</span> <span class="activity-text"><i class="fas fa-clock"></i> 50 min(s) Self-guided <span class="extra-route-note"><i class="fas fa-walking"></i> explore on your own</span></span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-tree"></i> Oishi Park</span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-leaf"></i> Maple Corridor</span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-cherry-blossom"></i> Kawaguchiko Cherry Blossom Festival <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzzS6QZByOx1Jb6bQH4_2AXi0iLrYHw4pCgw&s" alt="Cherry Blossom" class="activity-img" onclick="window.open('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzzS6QZByOx1Jb6bQH4_2AXi0iLrYHw4pCgw&s','_blank')"></span></div>
-            <div class="time-activity-row"><span class="time-badge">5:30 PM</span> <span class="activity-text"><i class="fas fa-undo-alt"></i> Return</span></div>
-            <div class="time-activity-row"><span class="time-badge">7:00 PM</span> <span class="activity-text"><i class="fas fa-train"></i> <a href="https://www.google.com/maps/dir/Tokyo+Sta.+-S+(Marunouchi+South+Exit),+2-ch%C5%8Dme-7+Marunouchi,+Chiyoda+City,+Tokyo+100-0005,+Japan/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12-16+Komagata,+Taito+City,+Tokyo+111-0043,+Japan/@35.6938358,139.7604854,7658m/data=!3m2!1e3!4b1!4m15!4m14!1m5!1m1!1s0x60188bfa2fb635d7:0xe178dfef5d7ba8e5!2m2!1d139.764709!2d35.6811418!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!3e3!5i5?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDgwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">JR Tokyo Station Marunouchi South Exit</a></span></div>
-            <div class="time-activity-row"><span class="time-badge">9:00 PM</span> <span class="activity-text"><i class="fas fa-hotel"></i> Back to Hotel</span></div>
-            <div class="alert-note"><i class="fas fa-camera"></i> Best views of Fuji-san! Don't forget your camera 📸</div>
-        </div>
-    </div>
-</div>
-
-<!-- MODAL DAY 6 – Kimi No Nawa -->
-<div class="modal-overlay" id="modal-day6" onclick="closeModalOutside(event, 'modal-day6')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 6 · Wednesday, Oct 14, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day6')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="movie-section">
-                <div class="movie-title"><i class="fas fa-film"></i> Kimi No Nawa (Your Name) DIY</div>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">4:00 AM</span> <span class="activity-text"><i class="fas fa-bell"></i> WAKE UP TIME</span></div>
-            <div class="time-activity-row"><span class="time-badge">5:00 AM</span> <span class="activity-text"><i class="fas fa-train"></i> <a href="https://www.google.com/maps/dir/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12+Komagata,+Taito+City,+Tokyo,+Japan/35.6795278,139.7195278/@35.683132,139.715085,15520m/am=t/data=!3m1!1e3!4m13!4m12!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!1m0!2m3!6e0!7e2!8j1770354000!3e3?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Asakusa → Shinjuku</a></span></div>
-            <div class="time-activity-row"><span class="time-badge">6:00 AM</span> <span class="activity-text"><i class="fas fa-map-pin"></i> <a href="https://www.google.com/maps/place/35%C2%B040'46.3%22N+139%C2%B043'10.3%22E/@35.6795381,139.7189788,19z/data=!3m1!4b1!4m6!3m5!1s0x0:0x0!7e2!8m2!3d35.6795369!4d139.7195259" target="_blank" class="map-link">Shinomachi Station</a></span></div>
-            <div class="time-activity-row"><span class="time-badge">7:00 AM</span> <span class="activity-text"><i class="fas fa-stairs"></i> <a href="https://www.google.com/maps/dir/Suga+Shrine,+5-6+Sugach%C5%8D,+Shinjuku+City,+Tokyo,+Japan/35%C2%B041'08.3%22N+139%C2%B043'25.5%22E/35%C2%B041'13.5%22N+139%C2%B043'22.0%22E/Yotsuya+Station,+1+Chome+Yotsuya,+Shinjuku+City,+Tokyo,+Japan/@35.6862815,139.7237734,970m/data=!3m3!1e3!4b1!5s0x60188c8d6f4217f7:0x8f4392e17c562e0!4m26!4m25!1m5!1m1!1s0x6018ece406d552f1:0x440be600a9c6807c!2m2!1d139.7224783!2d35.6852851!1m3!2m2!1d139.72375!2d35.6856389!1m3!2m2!1d139.7227778!2d35.6870833!1m5!1m1!1s0x60188c8a228fd68d:0x5400c08a1242a4f0!2m2!1d139.7302183!2d35.6861525!2m3!6e0!7e2!8j1772856000!3e2?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Suga Shrine Red Stairs</a></span></div>
-            <div class="time-activity-row">
-                <span class="time-badge">On the way</span>
-                <span class="activity-text">
-                    <i class="fas fa-camera"></i>
-                    <img src="https://files.tofugu.com/articles/japan/2017-10-03-your-name-locations/mitsumata-crossing.jpg" alt="Mitsumata Crossing - Taki" class="scene-photo" onclick="window.open('https://files.tofugu.com/articles/japan/2017-10-03-your-name-locations/mitsumata-crossing.jpg','_blank')" title="Click to enlarge">
-                    <img src="https://files.tofugu.com/articles/japan/2017-10-03-your-name-locations/suga-shrine-yotsumata.jpg" alt="Suga Shrine Yotsumata - Mitsuha" class="scene-photo" onclick="window.open('https://files.tofugu.com/articles/japan/2017-10-03-your-name-locations/suga-shrine-yotsumata.jpg','_blank')" title="Click to enlarge">
-                </span>
-            </div>
-            <div class="time-activity-row"><span class="time-badge">9:00 AM</span> <span class="activity-text"><i class="fas fa-tree"></i> <a href="https://www.google.com/maps/dir/Suga+Shrine,+5-6+Sugach%C5%8D,+Shinjuku+City,+Tokyo,+Japan/35%C2%B041'08.3%22N+139%C2%B043'25.5%22E/35%C2%B041'13.5%22N+139%C2%B043'22.0%22E/Shinjuku+Gyoen+National+Garden,+Naitomachi,+Shinjuku+City,+Tokyo,+Japan/Yotsuya+Station,+1+Chome+Yotsuya,+Shinjuku+City,+Tokyo,+Japan/@35.6853961,139.7148399,1432m/data=!3m2!1e3!5s0x60188c8d6f4217f7:0x8f4392e17c562e0!4m32!4m31!1m5!1m1!1s0x6018ece406d552f1:0x440be600a9c6807c!2m2!1d139.7224783!2d35.6852851!1m3!2m2!1d139.72375!2d35.6856389!1m3!2m2!1d139.7227778!2d35.6870833!1m5!1m1!1s0x60188cc21b93233f:0x6a1eb1b5a117f287!2m2!1d139.7100517!2d35.6851763!1m5!1m1!1s0x60188c8a228fd68d:0x5400c08a1242a4f0!2m2!1d139.7302183!2d35.6861525!2m3!6e0!7e2!8j1772856000!3e2?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Shinjuku Gyoen National Garden</a> <span class="extra-route-note"><i class="fas fa-route"></i> extra route</span></span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-map-pin"></i> Yotsuya Station</span></div>
-            <div class="time-activity-row"><span class="time-badge">11:00 AM</span> <span class="activity-text"><i class="fas fa-train"></i> (20 mins commute) ROPPONGI</span></div>
-            <div class="time-activity-row"><span class="time-badge">12:00 PM</span> <span class="activity-text"><i class="fas fa-building"></i> <a href="https://www.google.com/maps/dir/Yotsuya+Station,+1-ch%C5%8Dme+Yotsuya,+Shinjuku+City,+Tokyo+160-0004,+Japan/teamLab+Borderless:+MORI+Building+DIGITAL+ART+MUSEUM,+Azabudai+Hills+Garden+Plaza+B,+B1+5+Chome-%EF%BC%99+Toranomon,+Minato+City,+Tokyo+106-0041,+Japan/@35.6735782,139.7459949,942m/am=t/data=!3m2!1e3!5s0x60188b9741cfc0d3:0xc91c5c5975739ded!4m14!4m13!1m5!1m1!1s0x60188c8a228fd68d:0x5400c08a1242a4f0!2m2!1d139.7302183!2d35.6861525!1m5!1m1!1s0x601889fad49a9443:0x5831aba3288d2651!2m2!1d139.7432671!2d35.6620689!3e3?entry=ttu&g_ep=EgoyMDI2MDEyNi4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">TeamLab Borderless Mori Bldg</a></span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-leaf"></i> <a href="https://www.google.com/maps/dir/Azabu-Juban+Station/Roppongi+Hills/M%C5%8Dri+Garden/The+National+Art+Center,+Tokyo/Salon+de+Th%C3%A9+ROND/Roppongi+Sta./@35.6609467,139.7257486,1766m/data=!3m2!1e3!5s0x60188b7bf9866e17:0x8139f505624a731c!4m38!4m37!1m5!1m1!1s0x60188b9f05165cdf:0x6af41c4f54a76872!2m2!1d139.7366023!2d35.656399!1m5!1m1!1s0x60188b771049dc33:0x5bfe0248594cc802!2m2!1d139.7292319!2d35.6607397!1m5!1m1!1s0x60188b77b4ec062b:0x23ecb9dbb6be3cc7!2m2!1d139.7304934!2d35.6603225!1m5!1m1!1s0x60188b7bf6ceeb3f:0x4025f2eaf2aa9d18!2m2!1d139.726374!2d35.665289!1m5!1m1!1s0x60188b7bf6ceeb3f:0xf2ca6220813e971c!2m2!1d139.7260296!2d35.664861!1m5!1m1!1s0x60188b826ae3281d:0xf2a258ed2d09f4e!2m2!1d139.7320854!2d35.6632707!3e2?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Mori Garden</a></span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-coffee"></i> <a href="https://files.tofugu.com/articles/japan/2017-10-03-your-name-locations/salon-de-te-rond.jpg" target="_blank" class="image-link">Salon De the Rond</a></span></div>
-            <div class="time-activity-row"><span class="time-badge"></span> <span class="activity-text"><i class="fas fa-art"></i> <a href="https://files.tofugu.com/articles/japan/2017-10-03-your-name-locations/roppongi-art-center-1.jpg" target="_blank" class="image-link">The National Art Center</a></span></div>
-            <div class="time-activity-row"><span class="time-badge">5:00 PM</span> <span class="activity-text"><i class="fas fa-city"></i> <a href="https://www.klook.com/en-PH/activity/15762-roppongi-hills-observatory-deck-tokyo/?spm=SearchResult.SearchResult_LIST&clickId=42c5da6ef6" target="_blank" class="map-link">Roppongi Hills (Tokyo City View)</a></span></div>
-            <div class="time-activity-row"><span class="time-badge">8:00 PM</span> <span class="activity-text"><i class="fas fa-train"></i> <a href="https://www.google.com/maps/dir/Roppongi+Sta.,+9+Chome-7-39+Akasaka,+Minato+City,+Tokyo+107-0052,+Japan/APA+Hotel+Asakusa-Eki-mae,+1+Chome-12-16+Komagata,+Taito+City,+Tokyo+111-0043,+Japan/@35.683132,139.7237866,11179m/am=t/data=!3m1!1e3!4m19!4m18!1m5!1m1!1s0x60188b826ae3281d:0xf2a258ed2d09f4e!2m2!1d139.7320854!2d35.6632707!1m5!1m1!1s0x60188ec7952b5d81:0x51892c72f494f0a!2m2!1d139.7954851!2d35.7082123!2m3!6e0!7e2!8j1772827200!3e3!5i3?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D" target="_blank" class="map-link">Roppongi → Asakusa · Back to Hotel</a></span></div>
-            <div class="alert-note"><i class="fas fa-star"></i> Your Name pilgrimage complete! ✨</div>
-        </div>
-    </div>
-</div>
-
-<!-- MODAL DAY 7 -->
-<div class="modal-overlay" id="modal-day7" onclick="closeModalOutside(event, 'modal-day7')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 7 · Thursday, Oct 15, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day7')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="time-activity-row"><span class="time-badge">Morning</span> <span class="activity-text"><i class="fas fa-vest"></i> Kaminarimon (Kimono/Hakama fit – optional)</span></div>
-            <div class="time-activity-row"><span class="time-badge">Noon</span> <span class="activity-text"><i class="fas fa-bag-shopping"></i> Ginza / Yokohama Shopping (if time)</span></div>
-            <div class="alert-note"><i class="fas fa-shopping-bag"></i> Ginza luxury, Yokohama Minato Mirai</div>
-        </div>
-    </div>
-</div>
-
-<!-- MODAL DAY 8 -->
-<div class="modal-overlay" id="modal-day8" onclick="closeModalOutside(event, 'modal-day8')">
-    <div class="modal-content">
-        <div class="modal-header">
-            <span class="modal-title">📅 DAY 8 · Friday, Oct 16, 2026</span>
-            <button class="modal-close" onclick="closeModal('modal-day8')"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-            <div class="time-activity-row"><span class="time-badge">Morning</span> <span class="activity-text"><i class="fas fa-shopping-bag"></i> Last minute Shopping Asakusa</span></div>
-            <div class="time-activity-row"><span class="time-badge">12:00 PM</span> <span class="activity-text"><i class="fas fa-hotel"></i> Hotel Check Out (APA Hotel Asakusa-Ekimae)</span></div>
-            <div class="time-activity-row"><span class="time-badge">4:00 PM</span> <span class="activity-text"><i class="fas fa-plane-arrival"></i> Arrival Narita Airport</span></div>
-            <div class="time-activity-row"><span class="time-badge">6:00 PM</span> <span class="activity-text"><i class="fas fa-plane-departure"></i> Departure @ 6:00 PM</span></div>
-            <div class="alert-note"><i class="fas fa-check-circle"></i> Check-out 12pm · at Narita by 4pm · depart 6:00 PM</div>
-        </div>
-    </div>
-</div>
-
-<!-- ===== JAVASCRIPT ===== -->
 <script>
-    function openModal(id) {
-        document.getElementById(id).classList.add('active');
-        document.body.style.overflow = 'hidden';
-    }
 
-    function closeModal(id) {
-        document.getElementById(id).classList.remove('active');
-        document.body.style.overflow = 'auto';
-    }
+/* ========================================
+   PARTICLES
+======================================== */
 
-    function closeModalOutside(event, id) {
-        if (event.target === document.getElementById(id)) {
-            closeModal(id);
+const particles = document.getElementById("particles");
+
+for (let i = 0; i < 35; i++) {
+    const particle = document.createElement("span");
+    particle.className = "particle";
+
+    particle.style.left = Math.random() * 100 + "%";
+    particle.style.animationDuration = (8 + Math.random() * 15) + "s";
+    particle.style.animationDelay = (Math.random() * 10) + "s";
+    particle.style.opacity = Math.random();
+
+    const size = 2 + Math.random() * 4;
+    particle.style.width = size + "px";
+    particle.style.height = size + "px";
+
+    particles.appendChild(particle);
+}
+
+
+/* ========================================
+   PAGE NAVIGATION
+======================================== */
+
+function openBeijing() {
+    document.getElementById("homePage").classList.remove("active");
+    document.getElementById("beijingPage").classList.add("active");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+function goHome() {
+    document.getElementById("beijingPage").classList.remove("active");
+    document.getElementById("homePage").classList.add("active");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+
+/* ========================================
+   BEIJING - SHANGHAI ROUTE
+======================================== */
+
+function openChinaRoute() {
+    window.location.href =
+        "https://gfslifeinpixels.github.io/China-2026/";
+}
+
+
+/* ========================================
+   SHANGHAI PROMPTS
+======================================== */
+
+function askShanghai() {
+    document.getElementById("shanghaiModal").classList.add("show");
+}
+
+function closeShanghai() {
+    document.getElementById("shanghaiModal").classList.remove("show");
+}
+
+function shanghaiYes() {
+    document.getElementById("shanghaiModal").classList.remove("show");
+
+    setTimeout(() => {
+        document.getElementById("greatWallModal").classList.add("show");
+    }, 250);
+}
+
+function closeGreatWall() {
+    document.getElementById("greatWallModal").classList.remove("show");
+}
+
+
+/* ========================================
+   ACCORDION
+======================================== */
+
+document.querySelectorAll(".accordion-header").forEach(header => {
+
+    header.addEventListener("click", function() {
+
+        const item = this.parentElement;
+        const content = item.querySelector(".accordion-content");
+
+        const wasOpen = item.classList.contains("open");
+
+        /* Close all other sections */
+        document.querySelectorAll(".accordion-item").forEach(otherItem => {
+            otherItem.classList.remove("open");
+
+            const otherContent =
+                otherItem.querySelector(".accordion-content");
+
+            otherContent.style.maxHeight = null;
+        });
+
+        /* Open selected section */
+        if (!wasOpen) {
+            item.classList.add("open");
+            content.style.maxHeight = content.scrollHeight + "px";
         }
-    }
 
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') {
-            const openModals = document.querySelectorAll('.modal-overlay.active');
-            openModals.forEach(function(modal) {
-                closeModal(modal.id);
-            });
+    });
+
+});
+
+
+/* Close modals when clicking outside */
+
+document.querySelectorAll(".modal-overlay").forEach(modal => {
+    modal.addEventListener("click", function(e) {
+        if (e.target === modal) {
+            modal.classList.remove("show");
         }
     });
+});
+
+
+/* ESC key closes modals */
+
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") {
+        document.querySelectorAll(".modal-overlay")
+            .forEach(modal => modal.classList.remove("show"));
+    }
+});
+
 </script>
 
 </body>
