@@ -6,10 +6,11 @@
 <meta name="theme-color" content="#142b2b">
 <title>Beijing • End of Winter 2027</title>
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap');
 :root{--ink:#f7f0df;--muted:#d7d2bd;--gold:#e7bd72;--jade:#8fb8a2;--night:#102626;--panel:rgba(9,29,29,.82);--line:rgba(231,189,114,.35)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:#122b2b}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"DM Sans", "Manrope", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;background:#122b2b}
 button{font:inherit}
 .scene{min-height:100vh;position:relative;overflow:hidden;background:
  radial-gradient(ellipse at 78% 15%,rgba(231,189,114,.16),transparent 30%),
@@ -24,115 +25,89 @@ button{font:inherit}
 .wrap{width:min(100% - 32px,900px);margin:auto;position:relative;z-index:1;padding:28px 0 48px}
 .topline{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--gold);font:11px/1.4 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
 .seal{border:1px solid var(--gold);border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:22px;color:var(--gold)}
-h1{font-weight:400;font-size:clamp(40px,8vw,76px);line-height:.98;letter-spacing:.02em;margin:36px 0 12px}
-.kicker{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font:12px Arial,sans-serif}
-.subtitle{color:var(--muted);font-size:17px;line-height:1.6;max-width:620px}
+h1{font-family:Manrope,"DM Sans",sans-serif;font-weight:800;font-size:clamp(44px,9vw,82px);line-height:.94;letter-spacing:-.065em;margin:36px 0 16px;text-shadow:0 8px 32px #06151580}
+.kicker{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font:700 10px/1.5 "DM Sans",sans-serif}
+.subtitle{color:var(--muted);font-size:clamp(15px,2vw,17px);font-weight:400;line-height:1.75;max-width:620px;letter-spacing:.005em}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(10px);box-shadow:0 18px 60px #06151580;padding:clamp(18px,4vw,30px);margin-top:26px}
-.panel h2{font-weight:400;color:var(--gold);font-size:25px;margin:0 0 8px}
-.small{color:var(--muted);font:12px/1.6 Arial,sans-serif}
+.panel h2{font-family:Manrope,sans-serif;font-weight:800;color:var(--gold);font-size:clamp(21px,3vw,27px);letter-spacing:-.035em;margin:0 0 8px}
+.small{color:var(--muted);font:500 12px/1.7 "DM Sans",sans-serif}
 .checkgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin-top:20px}
-.check{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff18;font:14px/1.45 Arial,sans-serif;color:#f3efdf}
+.check{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff18;font:500 13px/1.55 "DM Sans",sans-serif;color:#f3efdf}
 .check input{accent-color:#cda45f;width:17px;height:17px;flex:none;margin:1px 0 0}
-.hint{text-align:center;margin:24px 0 0;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;animation:pulse 2s infinite}
+.hint{text-align:center;margin:24px 0 0;color:var(--gold);font:700 10px "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.55}}
 .hidden{display:none!important}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 22px}
 .nav button,.back{border:1px solid var(--line);background:#0b2424cc;color:var(--gold);border-radius:999px;padding:10px 15px;cursor:pointer}
 .nav button:hover,.back:hover{background:#24413b}
-.section-title{display:flex;align-items:center;gap:12px;margin:30px 0 12px;color:var(--gold);font-size:25px;font-weight:400}
+.section-title{display:flex;align-items:center;gap:12px;margin:30px 0 12px;color:var(--gold);font:800 clamp(21px,3vw,26px)/1.2 Manrope,sans-serif;letter-spacing:-.04em}
 .section-title:after{content:"";height:1px;flex:1;background:var(--line)}
 details{border:1px solid var(--line);border-radius:13px;background:#0b2424b8;margin:10px 0;overflow:hidden}
-summary{cursor:pointer;list-style:none;padding:16px 18px;color:var(--gold);font-size:18px}
+summary{cursor:pointer;list-style:none;padding:16px 18px;color:var(--gold);font:700 15px/1.4 "DM Sans",sans-serif;letter-spacing:.005em}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"＋";float:right;color:var(--jade)}
 details[open] summary:after{content:"−"}
-.detail-body{padding:0 18px 17px;color:var(--muted);font:14px/1.8 Arial,sans-serif}
+.detail-body{padding:0 18px 17px;color:var(--muted);font:500 13px/1.85 "DM Sans",sans-serif}
 .detail-body strong{color:var(--ink);font-weight:600}
 .hotel-link{color:var(--gold);text-decoration:underline;text-decoration-style:dotted;cursor:pointer}
 .day{display:grid;grid-template-columns:125px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid #ffffff20}
 .day:last-child{border-bottom:0}
-.date{color:var(--gold);font:12px/1.6 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.activities{font:14px/1.8 Arial,sans-serif;color:var(--ink)}
+.date{color:var(--gold);font:700 10px/1.7 "DM Sans",sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.activities{font:500 13px/1.85 "DM Sans",sans-serif;color:var(--ink)}
 .activities ul{margin:0;padding-left:18px}
 .activities li{padding:2px 0}
 .hotel-note{font:12px/1.7 Arial,sans-serif;color:var(--muted);margin-top:18px;padding:14px;border-left:2px solid var(--gold);background:#ffffff08}
-.footer{text-align:center;color:#c9c3ae;font:11px Arial,sans-serif;letter-spacing:.12em;margin-top:34px}
+.footer{text-align:center;color:#c9c3ae;font:700 10px "DM Sans",sans-serif;letter-spacing:.14em;margin-top:34px}
 @media(max-width:560px){.checkgrid{grid-template-columns:1fr}.day{grid-template-columns:1fr;gap:5px}.wrap{width:min(100% - 24px,900px);padding-top:18px}.topline{font-size:9px}.subtitle{font-size:15px}}
 
-/* Floating dragon atmosphere */
-.dragon-float{
-  position:fixed; z-index:0; pointer-events:none;
-  width:min(58vw,620px); height:auto; opacity:.13;
-  color:#e7bd72; filter:drop-shadow(0 0 18px rgba(231,189,114,.18));
-  animation:dragonDrift 22s ease-in-out infinite alternate;
-}
-.dragon-float.one{top:8%;right:-8%;transform:rotate(-10deg)}
-.dragon-float.two{bottom:4%;left:-12%;width:min(44vw,470px);opacity:.075;
-  animation-duration:28s;animation-direction:alternate-reverse}
-@keyframes dragonDrift{
-  0%{translate:0 0;rotate:-3deg}
-  50%{translate:-22px 18px;rotate:2deg}
-  100%{translate:12px -16px;rotate:-1deg}
-}
-@media(prefers-reduced-motion:reduce){
- .dragon-float{animation:none}
-}
+/* Fresh, playful palette and typography refresh */
+:root{--ink:#f4f7f2;--muted:#c5d7d1;--gold:#ffd17c;--jade:#9de5ce;--night:#142f3a;--panel:rgba(19,48,57,.88);--line:rgba(157,229,206,.34);--coral:#ff9c83;--lavender:#c9b8ff}
+body{font-family:"Nunito","DM Sans",system-ui,sans-serif;background:#142f3a}
+.scene{background:
+ radial-gradient(ellipse at 12% 12%,rgba(201,184,255,.22),transparent 30%),
+ radial-gradient(ellipse at 88% 22%,rgba(255,156,131,.18),transparent 27%),
+ radial-gradient(ellipse at 52% 80%,rgba(113,201,174,.15),transparent 36%),
+ linear-gradient(180deg,rgba(12,34,45,.24),rgba(12,34,45,.84)),
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3ClinearGradient id='m' x2='0' y2='1'%3E%3Cstop stop-color='%2388b8ad' stop-opacity='.48'/%3E%3Cstop offset='1' stop-color='%23112c38' stop-opacity='.98'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23m)' d='M0 430 130 290 220 390 350 210 470 390 590 250 740 420 870 230 1010 400 1120 300 1200 390V800H0Z'/%3E%3Cpath fill='%230e2935' opacity='.92' d='M0 520 180 390 300 510 450 340 600 520 760 370 920 540 1080 390 1200 500V800H0Z'/%3E%3Cpath d='M0 600 Q200 550 400 620 T800 600 T1200 620V800H0Z' fill='%230b222d'/%3E%3C/svg%3E");
+ background-size:cover;background-position:center}
+.scene:after{filter:sepia(.18) saturate(1.2) drop-shadow(0 0 28px rgba(255,209,124,.42));opacity:.16}
+h1,.panel h2,.section-title{font-family:"Outfit","Manrope",sans-serif;letter-spacing:-.045em}
+h1{font-weight:800}
+.kicker,.topline,.date,.footer{font-family:"Outfit","Nunito",sans-serif}
+.subtitle{color:#d5e3dc}
+.panel{background:linear-gradient(145deg,rgba(26,59,67,.91),rgba(17,43,54,.91));border-color:rgba(157,229,206,.32);box-shadow:0 18px 60px rgba(3,18,27,.38),inset 0 1px rgba(255,255,255,.06)}
+.panel h2{color:var(--jade)}
+.small{color:#c5d7d1}
+.check{font-family:"Nunito",sans-serif;color:#f4f7f2}
+.check input{accent-color:#9de5ce}
+.hint{color:var(--coral);font-family:"Outfit",sans-serif}
+.nav button,.back{font-family:"Nunito",sans-serif;font-weight:800;color:#ffe0a2;background:rgba(31,67,72,.88);border-color:rgba(255,209,124,.45)}
+.nav button:hover,.back:hover{background:#315f60}
+.section-title{color:#ffd17c}
+details{background:rgba(17,46,55,.88);border-color:rgba(157,229,206,.3)}
+summary{font-family:"Nunito",sans-serif;color:#ffd17c;font-weight:900}
+summary:after{color:var(--coral)}
+.detail-body,.activities,.hotel-note{font-family:"Nunito",sans-serif;color:#d5e3dc}
+.detail-body strong,.activities strong,.hotel-note strong{color:#fff1d4}
+.hotel-link{color:#9de5ce;text-decoration-color:var(--coral)}
+.day{border-color:rgba(197,215,209,.2)}
+.date{color:#ffb39f}
+.hotel-note{border-left-color:var(--coral);background:rgba(255,255,255,.045)}
+.seal{border-color:var(--coral);color:var(--coral);box-shadow:0 0 22px rgba(255,156,131,.13)}
+@media(max-width:560px){.scene:after{font-size:210px;right:-.3em;top:22vh;opacity:.12}}
 
 </style>
 </head>
 <body>
-
-<svg class="dragon-float one" viewBox="0 0 640 420" aria-hidden="true">
- <path d="M72 270 C105 205 170 185 220 215 C252 234 265 278 236 302
- C207 327 163 310 169 278 C176 243 230 239 267 258
- C318 284 350 340 415 322 C470 307 481 254 448 222
- C415 191 373 210 379 244 C385 277 429 286 456 267
- C490 244 485 198 461 174 C436 149 396 150 378 170
- M220 215 C250 170 291 150 326 158 C349 163 365 181 362 201
- M326 158 C310 126 315 99 340 82 C358 69 383 76 390 95
- L412 111 L389 122 L407 141 L374 139
- M340 82 L326 56 L354 66 L369 43 L377 76
- M448 222 C474 190 506 177 533 190 L562 205 L535 214 L552 235
- M533 190 L548 164 L555 194
- M169 278 C130 269 112 243 121 218 C128 198 150 190 168 198
- M121 218 L91 205 L105 232 L78 244
- M236 302 C260 337 291 354 328 351
- M328 351 L347 376 L354 346 L382 360 L370 331
- M267 258 C289 230 319 218 349 226
- M349 226 L371 211 L366 238 L393 246
- M72 270 C52 293 48 319 62 339
- M62 339 L40 358 L72 355 L84 380"
- fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M392 96 L402 89 M405 116 L420 120 M550 199 L568 190" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-</svg>
-<svg class="dragon-float two" viewBox="0 0 640 420" aria-hidden="true">
- <path d="M72 270 C105 205 170 185 220 215 C252 234 265 278 236 302
- C207 327 163 310 169 278 C176 243 230 239 267 258
- C318 284 350 340 415 322 C470 307 481 254 448 222
- C415 191 373 210 379 244 C385 277 429 286 456 267
- C490 244 485 198 461 174 C436 149 396 150 378 170
- M220 215 C250 170 291 150 326 158 C349 163 365 181 362 201
- M326 158 C310 126 315 99 340 82 C358 69 383 76 390 95
- L412 111 L389 122 L407 141 L374 139
- M340 82 L326 56 L354 66 L369 43 L377 76
- M448 222 C474 190 506 177 533 190 L562 205 L535 214 L552 235
- M533 190 L548 164 L555 194
- M169 278 C130 269 112 243 121 218 C128 198 150 190 168 198
- M121 218 L91 205 L105 232 L78 244
- M236 302 C260 337 291 354 328 351
- M328 351 L347 376 L354 346 L382 360 L370 331"
- fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-
 <main class="scene" id="cover">
  <div class="wrap">
   <div class="topline"><span>GF Travel Journal · China Edition</span><span class="seal">龍</span></div>
-  <p class="kicker">A winter’s last whisper · March 2027</p>
+  <p class="kicker">THE WINTER FINALE · MARCH 2027</p>
   <h1>Beijing<br><span style="color:var(--gold)">Awakens</span></h1>
-  <p class="subtitle">A journey beneath the dragon’s watch, where the last breath of winter meets the first hints of spring. Prepare your essentials before setting off.</p>
+  <p class="subtitle">Chase the last of winter. Catch the first spark of spring. Four days, one legendary city — let the adventure begin.</p>
   <section class="panel" aria-label="Travel essentials">
-   <h2>Before the Dragon Calls</h2>
-   <p class="small">Your travel checklist · Tap each item as you prepare.</p>
+   <h2>GET TRIP-READY</h2>
+   <p class="small">THE PRE-FLIGHT CHECKLIST · Tick it off as you go.</p>
    <div class="checkgrid">
     <label class="check"><input type="checkbox"> Passport (valid for at least 6 months)</label>
     <label class="check"><input type="checkbox"> China visa / entry requirements checked</label>
@@ -153,7 +128,7 @@ details[open] summary:after{content:"−"}
    </div>
    <p class="small" style="margin-top:18px">Check current entry rules, airline baggage restrictions, and eSIM compatibility before departure.</p>
   </section>
-  <p class="hint">✦ Tap anywhere outside the checklist to begin ✦</p>
+  <p class="hint">✦ READY TO ROAM? TAP ANYWHERE TO ENTER ✦</p>
  </div>
 </main>
 
@@ -162,7 +137,7 @@ details[open] summary:after{content:"−"}
   <div class="nav"><span class="kicker">GF Travel Journal · Beijing 2027</span><button class="back" id="backBtn">← Cover & checklist</button></div>
   <p class="kicker">March 4 — 7, 2027</p>
   <h1 style="margin-top:18px">The <span style="color:var(--gold)">Journey</span></h1>
-  <p class="subtitle">Four days of imperial history, ancient wonders, city lights and a little dragon magic.</p>
+  <p class="subtitle">Big history. Iconic sights. Epic eats. Your Beijing story starts here.</p>
 
   <h2 class="section-title">Flights</h2>
   <details>
@@ -196,30 +171,30 @@ details[open] summary:after{content:"−"}
    </div>
   </details>
 
-  <h2 class="section-title">Daily Itinerary</h2>
+  <h2 class="section-title">The Game Plan</h2>
   <section class="panel">
    <div class="day">
     <div class="date">04 March<br>Day 01</div>
-    <div class="activities"><strong>Arrival & Old Beijing</strong><ul>
+    <div class="activities"><strong>TOUCH DOWN & TIME-TRAVEL</strong><ul>
      <li>Arrive in Beijing and transfer to the hotel</li><li>Check in at <span class="hotel-link" data-hotel>Sunworld Hotel Wangfujing</span></li>
      <li>Visit Temple of Heaven</li><li>Explore Qianmen Street</li><li>Hanfu rental experience</li><li><strong>Food recommendation:</strong> Peking duck</li>
     </ul></div>
    </div>
    <div class="day">
     <div class="date">05 March<br>Day 02</div>
-    <div class="activities"><strong>Imperial Wonders</strong><ul>
+    <div class="activities"><strong>THE GREAT WALL & THE IMPERIAL CITY</strong><ul>
      <li>Mutianyu Great Wall</li><li>Forbidden City</li><li>Tiananmen Square</li><li>Lunch buffet included</li>
     </ul></div>
    </div>
    <div class="day">
     <div class="date">06 March<br>Day 03</div>
-    <div class="activities"><strong>A Day of Adventure</strong><ul>
+    <div class="activities"><strong>THRILLS, RIDES & HOT POT</strong><ul>
      <li>Universal Studios Beijing</li><li><strong>Food recommendation:</strong> Haidilao</li>
     </ul></div>
    </div>
    <div class="day">
     <div class="date">07 March<br>Day 04</div>
-    <div class="activities"><strong>Until We Meet Again</strong><ul>
+    <div class="activities"><strong>ONE LAST BEIJING MORNING</strong><ul>
      <li>Check out and depart for the airport</li><li>Return flight to Manila · PR 359</li>
     </ul></div>
    </div>
