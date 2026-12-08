@@ -1,181 +1,323 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#142b2b">
-<title>Beijing • End of Winter 2027</title>
-<style>
-:root{--ink:#f7f0df;--muted:#d7d2bd;--gold:#e7bd72;--jade:#8fb8a2;--night:#102626;--panel:rgba(9,29,29,.82);--line:rgba(231,189,114,.35)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:#122b2b}
-button{font:inherit}
-.scene{min-height:100vh;position:relative;overflow:hidden;background:
- radial-gradient(ellipse at 78% 15%,rgba(231,189,114,.16),transparent 30%),
- linear-gradient(180deg,rgba(9,27,29,.28),rgba(9,27,29,.88)),
- url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3ClinearGradient id='m' x2='0' y2='1'%3E%3Cstop stop-color='%237a9a8a' stop-opacity='.35'/%3E%3Cstop offset='1' stop-color='%230b2424' stop-opacity='.95'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23m)' d='M0 430 130 290 220 390 350 210 470 390 590 250 740 420 870 230 1010 400 1120 300 1200 390V800H0Z'/%3E%3Cpath fill='%23091e20' opacity='.9' d='M0 520 180 390 300 510 450 340 600 520 760 370 920 540 1080 390 1200 500V800H0Z'/%3E%3Cpath d='M0 600 Q200 550 400 620 T800 600 T1200 620V800H0Z' fill='%2307191b'/%3E%3C/svg%3E");
- background-size:cover;background-position:center}
-.scene:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 20%,#f3dfb4 50%,transparent 60%),radial-gradient(1px 1px at 70% 30%,#f3dfb4 50%,transparent 60%),radial-gradient(2px 2px at 88% 65%,#f3dfb4 50%,transparent 60%);opacity:.45}
-/* A softly glowing dragon drifts behind the itinerary content. */
-.scene:after{content:"🐉";position:fixed;z-index:0;pointer-events:none;right:-.12em;top:17vh;font-family:system-ui,sans-serif;font-size:clamp(190px,34vw,440px);line-height:1;opacity:.13;filter:sepia(.35) saturate(.8) drop-shadow(0 0 24px rgba(231,189,114,.32));transform:rotate(-13deg);animation:dragonDrift 15s ease-in-out infinite alternate;}
-@keyframes dragonDrift{0%{translate:0 0;rotate:-5deg;}50%{translate:-22px -24px;rotate:1deg;}100%{translate:-46px 16px;rotate:-2deg;}}
-@media(prefers-reduced-motion:reduce){.scene:after{animation:none}}
-.wrap{width:min(100% - 32px,900px);margin:auto;position:relative;z-index:1;padding:28px 0 48px}
-.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--gold);font:11px/1.4 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
-.seal{border:1px solid var(--gold);border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:22px;color:var(--gold)}
-h1{font-weight:400;font-size:clamp(40px,8vw,76px);line-height:.98;letter-spacing:.02em;margin:36px 0 12px}
-.kicker{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font:12px Arial,sans-serif}
-.subtitle{color:var(--muted);font-size:17px;line-height:1.6;max-width:620px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(10px);box-shadow:0 18px 60px #06151580;padding:clamp(18px,4vw,30px);margin-top:26px}
-.panel h2{font-weight:400;color:var(--gold);font-size:25px;margin:0 0 8px}
-.small{color:var(--muted);font:12px/1.6 Arial,sans-serif}
-.checkgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin-top:20px}
-.check{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff18;font:14px/1.45 Arial,sans-serif;color:#f3efdf}
-.check input{accent-color:#cda45f;width:17px;height:17px;flex:none;margin:1px 0 0}
-.hint{text-align:center;margin:24px 0 0;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.55}}
-.hidden{display:none!important}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 22px}
-.nav button,.back{border:1px solid var(--line);background:#0b2424cc;color:var(--gold);border-radius:999px;padding:10px 15px;cursor:pointer}
-.nav button:hover,.back:hover{background:#24413b}
-.section-title{display:flex;align-items:center;gap:12px;margin:30px 0 12px;color:var(--gold);font-size:25px;font-weight:400}
-.section-title:after{content:"";height:1px;flex:1;background:var(--line)}
-details{border:1px solid var(--line);border-radius:13px;background:#0b2424b8;margin:10px 0;overflow:hidden}
-summary{cursor:pointer;list-style:none;padding:16px 18px;color:var(--gold);font-size:18px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"＋";float:right;color:var(--jade)}
-details[open] summary:after{content:"−"}
-.detail-body{padding:0 18px 17px;color:var(--muted);font:14px/1.8 Arial,sans-serif}
-.detail-body strong{color:var(--ink);font-weight:600}
-.hotel-link{color:var(--gold);text-decoration:underline;text-decoration-style:dotted;cursor:pointer}
-.day{display:grid;grid-template-columns:125px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid #ffffff20}
-.day:last-child{border-bottom:0}
-.date{color:var(--gold);font:12px/1.6 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.activities{font:14px/1.8 Arial,sans-serif;color:var(--ink)}
-.activities ul{margin:0;padding-left:18px}
-.activities li{padding:2px 0}
-.hotel-note{font:12px/1.7 Arial,sans-serif;color:var(--muted);margin-top:18px;padding:14px;border-left:2px solid var(--gold);background:#ffffff08}
-.footer{text-align:center;color:#c9c3ae;font:11px Arial,sans-serif;letter-spacing:.12em;margin-top:34px}
-@media(max-width:560px){.checkgrid{grid-template-columns:1fr}.day{grid-template-columns:1fr;gap:5px}.wrap{width:min(100% - 24px,900px);padding-top:18px}.topline{font-size:9px}.subtitle{font-size:15px}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beijing Itinerary · 4 Days of Wonders</title>
+    <!-- Google Fonts for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f5f2eb;
+            padding: 2rem 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            color: #2e2b27;
+        }
+
+        .itinerary {
+            max-width: 900px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        /* header */
+        .itinerary-header {
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .itinerary-header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #1f1c18;
+            margin-bottom: 0.25rem;
+        }
+
+        .itinerary-header .subhead {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #6b6258;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+
+        /* day card */
+        .day-card {
+            background: #ffffff;
+            border-radius: 28px;
+            box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.02);
+            padding: 1.8rem 2rem 2rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            border: 1px solid #ede9e0;
+        }
+
+        .day-card:hover {
+            box-shadow: 0 20px 32px -12px rgba(0, 0, 0, 0.12), 0 6px 16px rgba(0, 0, 0, 0.02);
+            transform: translateY(-2px);
+        }
+
+        /* date + day badge row */
+        .day-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 1.2rem;
+            border-bottom: 1px dashed #d9d1c5;
+            padding-bottom: 1rem;
+        }
+
+        .date {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .date .day-number {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #b07d4c;
+            background: #faf3ea;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            letter-spacing: 0.3px;
+        }
+
+        .date .calendar-date {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #1f1c18;
+        }
+
+        .day-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #1f1c18;
+            margin-bottom: 0.25rem;
+        }
+
+        .day-sub {
+            font-size: 0.95rem;
+            font-weight: 400;
+            color: #8c7a6b;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        /* activity list */
+        .activity-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1.2rem;
+        }
+
+        .activity-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.9rem;
+            font-size: 1.05rem;
+            line-height: 1.5;
+            color: #3d3831;
+            padding: 0.3rem 0;
+        }
+
+        .activity-list li .emoji-bullet {
+            font-size: 1.3rem;
+            flex-shrink: 0;
+            width: 1.8rem;
+            text-align: center;
+            filter: drop-shadow(0 2px 2px rgba(0,0,0,0.05));
+        }
+
+        .activity-list li .activity-text {
+            flex: 1;
+        }
+
+        .activity-list li strong {
+            font-weight: 600;
+            color: #1f1c18;
+        }
+
+        .food-tag {
+            display: inline-block;
+            background: #fef3e3;
+            color: #a5652c;
+            font-weight: 500;
+            font-size: 0.85rem;
+            padding: 0.15rem 0.8rem;
+            border-radius: 30px;
+            margin-left: 0.5rem;
+            border: 1px solid #fae1c7;
+            white-space: nowrap;
+        }
+
+        .included-badge {
+            background: #e4f0e7;
+            color: #2a6e4a;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            display: inline-block;
+            margin-left: 0.5rem;
+            border: 1px solid #cde4d6;
+            vertical-align: middle;
+        }
+
+        /* flight row special */
+        .flight-detail {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: #f8f5f0;
+            padding: 0.8rem 1rem;
+            border-radius: 60px;
+            margin-top: 0.5rem;
+            font-size: 0.98rem;
+            font-weight: 500;
+            color: #3b352e;
+            border: 1px solid #e6dfd5;
+            flex-wrap: wrap;
+        }
+
+        .flight-detail .plane-icon {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        .flight-detail .flight-code {
+            background: #ffffff;
+            padding: 0.15rem 0.7rem;
+            border-radius: 30px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: #1f1c18;
+            border: 1px solid #ddd6cc;
+            font-size: 0.9rem;
+        }
+
+        /* footer / note */
+        .itinerary-footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #a1978b;
+            margin-top: 1.5rem;
+            border-top: 1px solid #e2dbd2;
+            padding-top: 1.5rem;
+            letter-spacing: 0.3px;
+        }
+
+        /* responsive adjustments */
+        @media (max-width: 600px) {
+            body {
+                padding: 1.2rem 1rem;
+            }
+
+            .day-card {
+                padding: 1.5rem 1.2rem;
+                border-radius: 22px;
+            }
+
+            .day-title {
+                font-size: 1.3rem;
+            }
+
+            .date .calendar-date {
+                font-size: 1.1rem;
+            }
+
+            .activity-list li {
+                font-size: 0.98rem;
+                gap: 0.6rem;
+            }
+
+            .food-tag {
+                margin-left: 0.3rem;
+                white-space: normal;
+                font-size: 0.75rem;
+                padding: 0.1rem 0.6rem;
+            }
+
+            .flight-detail {
+                font-size: 0.9rem;
+                padding: 0.7rem 1rem;
+            }
+
+            .day-meta {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .activity-list li {
+                flex-wrap: wrap;
+            }
+            .activity-list li .emoji-bullet {
+                width: 1.5rem;
+            }
+        }
+    </style>
 </head>
 <body>
-<main class="scene" id="cover">
- <div class="wrap">
-  <div class="topline"><span>GF Travel Journal · China Edition</span><span class="seal">龍</span></div>
-  <p class="kicker">A winter’s last whisper · March 2027</p>
-  <h1>Beijing<br><span style="color:var(--gold)">Awakens</span></h1>
-  <p class="subtitle">A journey beneath the dragon’s watch, where the last breath of winter meets the first hints of spring. Prepare your essentials before setting off.</p>
-  <section class="panel" aria-label="Travel essentials">
-   <h2>Before the Dragon Calls</h2>
-   <p class="small">Your travel checklist · Tap each item as you prepare.</p>
-   <div class="checkgrid">
-    <label class="check"><input type="checkbox"> Passport (valid for at least 6 months)</label>
-    <label class="check"><input type="checkbox"> China visa / entry requirements checked</label>
-    <label class="check"><input type="checkbox"> Flight tickets and boarding details</label>
-    <label class="check"><input type="checkbox"> Hotel booking confirmation</label>
-    <label class="check"><input type="checkbox"> China-compatible eSIM / data plan</label>
-    <label class="check"><input type="checkbox"> Travel insurance</label>
-    <label class="check"><input type="checkbox"> Payment cards and some cash (RMB)</label>
-    <label class="check"><input type="checkbox"> Alipay / WeChat Pay set up</label>
-    <label class="check"><input type="checkbox"> Power adapter and charging cables</label>
-    <label class="check"><input type="checkbox"> Power bank (carry-on, airline-compliant)</label>
-    <label class="check"><input type="checkbox"> Warm layers, coat, scarf and gloves</label>
-    <label class="check"><input type="checkbox"> Comfortable walking shoes</label>
-    <label class="check"><input type="checkbox"> Personal medication and basic toiletries</label>
-    <label class="check"><input type="checkbox"> Offline maps and translation app</label>
-    <label class="check"><input type="checkbox"> Copies of important documents</label>
-    <label class="check"><input type="checkbox"> Camera / phone storage cleared</label>
-   </div>
-   <p class="small" style="margin-top:18px">Check current entry rules, airline baggage restrictions, and eSIM compatibility before departure.</p>
-  </section>
-  <p class="hint">✦ Tap anywhere outside the checklist to begin ✦</p>
- </div>
-</main>
+    <div class="itinerary">
+        <!-- page header -->
+        <div class="itinerary-header">
+            <h1>Beijing · China</h1>
+            <div class="subhead">Four days of culture, adventure & flavour</div>
+        </div>
 
-<main class="scene hidden" id="journey">
- <div class="wrap">
-  <div class="nav"><span class="kicker">GF Travel Journal · Beijing 2027</span><button class="back" id="backBtn">← Cover & checklist</button></div>
-  <p class="kicker">March 4 — 7, 2027</p>
-  <h1 style="margin-top:18px">The <span style="color:var(--gold)">Journey</span></h1>
-  <p class="subtitle">Four days of imperial history, ancient wonders, city lights and a little dragon magic.</p>
+        <!-- DAY 1 -->
+        <div class="day-card">
+            <div class="day-meta">
+                <div class="date">
+                    <span class="day-number">Day 01</span>
+                    <span class="calendar-date">04 March</span>
+                </div>
+                <div class="day-title">Arrival & Old Beijing</div>
+            </div>
+            <ul class="activity-list">
+                <li>
+                    <span class="emoji-bullet">🛬</span>
+                    <span class="activity-text">Arrive in Beijing and transfer to the hotel</span>
+                </li>
+                <li>
+                    <span class="emoji-bullet">🏨</span>
+                    <span class="activity-text">Check in at <strong>Sunworld Hotel Wangfujing</strong></span>
+                </li>
+                <li>
+                    <span class="emoji-bullet">🏛️</span>
+                    <span class="activity-text">Visit <strong>Temple of Heaven</strong></span>
+                </li>
+                <li>
+                    <span class="emoji-bullet">🏮</span>
+                    <span class="activity-text">Explore <strong>Qianmen Street</strong></span>
+                </li>
+                <li>
+                    <span class="emoji-bullet">👘</span>
+                    <span class="activity-text">Hanfu rental experience</span>
+                </li>
+                <li>
+                    <span class="emoji-bullet">🍽
 
-  <h2 class="section-title">Flights</h2>
-  <details>
-   <summary>Outbound Flight · Manila → Beijing</summary>
-   <div class="detail-body">
-    <strong>Date:</strong> March 4, 2027<br>
-    <strong>Airline:</strong> Philippine Airlines<br>
-    <strong>Flight number:</strong> PR 358<br>
-    <strong>Departure:</strong> 7:00 AM<br>
-    <strong>Arrival:</strong> 11:55 AM
-   </div>
-  </details>
-  <details>
-   <summary>Return Flight · Beijing → Manila</summary>
-   <div class="detail-body">
-    <strong>Date:</strong> March 7, 2027<br>
-    <strong>Airline:</strong> Philippine Airlines<br>
-    <strong>Flight number:</strong> PR 359<br>
-    <strong>Departure:</strong> 12:55 PM<br>
-    <strong>Arrival:</strong> 6:00 PM
-   </div>
-  </details>
-
-  <h2 class="section-title">Your Stay</h2>
-  <details>
-   <summary>Sunworld Hotel Wangfujing · Tap to view details</summary>
-   <div class="detail-body">
-    <strong>Address:</strong> 88 Dengshikou, Dongcheng District, Beijing, China, 100006<br>
-    <strong>Chinese address:</strong> 灯市口大街88号, 北京, 中国<br>
-    <strong>Contact:</strong> +86 10 5816 8999
-   </div>
-  </details>
-
-  <h2 class="section-title">Daily Itinerary</h2>
-  <section class="panel">
-   <div class="day">
-    <div class="date">04 March<br>Day 01</div>
-    <div class="activities"><strong>Arrival & Old Beijing</strong><ul>
-     <li>Arrive in Beijing and transfer to the hotel</li><li>Check in at <span class="hotel-link" data-hotel>Sunworld Hotel Wangfujing</span></li>
-     <li>Visit Temple of Heaven</li><li>Explore Qianmen Street</li><li>Hanfu rental experience</li><li><strong>Food recommendation:</strong> Peking duck</li>
-    </ul></div>
-   </div>
-   <div class="day">
-    <div class="date">05 March<br>Day 02</div>
-    <div class="activities"><strong>Imperial Wonders</strong><ul>
-     <li>Mutianyu Great Wall</li><li>Forbidden City</li><li>Tiananmen Square</li><li>Lunch buffet included</li>
-    </ul></div>
-   </div>
-   <div class="day">
-    <div class="date">06 March<br>Day 03</div>
-    <div class="activities"><strong>A Day of Adventure</strong><ul>
-     <li>Universal Studios Beijing</li><li><strong>Food recommendation:</strong> Haidilao</li>
-    </ul></div>
-   </div>
-   <div class="day">
-    <div class="date">07 March<br>Day 04</div>
-    <div class="activities"><strong>Until We Meet Again</strong><ul>
-     <li>Check out and depart for the airport</li><li>Return flight to Manila · PR 359</li>
-    </ul></div>
-   </div>
-   <div class="hotel-note"><strong>Hotel for the duration of the trip:</strong> <span class="hotel-link" data-hotel>Sunworld Hotel Wangfujing</span><br>88 Dengshikou, Dongcheng District, Beijing, China, 100006 · +86 10 5816 8999</div>
-  </section>
-  <p class="footer">旅途愉快 · MAY YOUR JOURNEY BE LEGENDARY</p>
- </div>
-</main>
-<script>
-const cover=document.getElementById('cover');
-const journey=document.getElementById('journey');
-function openJourney(){cover.classList.add('hidden');journey.classList.remove('hidden');window.scrollTo(0,0)}
-function openCover(){journey.classList.add('hidden');cover.classList.remove('hidden');window.scrollTo(0,0)}
-cover.addEventListener('click',e=>{if(e.target.closest('input,label'))return;openJourney()});
-document.getElementById('backBtn').addEventListener('click',openCover);
-document.querySelectorAll('[data-hotel]').forEach(el=>el.addEventListener('click',()=>{
- const hotelDetails=[...document.querySelectorAll('details')].find(d=>d.textContent.includes('Sunworld Hotel'));
- if(hotelDetails){hotelDetails.open=true;hotelDetails.scrollIntoView({behavior:'smooth',block:'center'});}
-}));
-</script>
-</body>
-</html>
