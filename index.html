@@ -96,6 +96,17 @@ summary:after{color:var(--coral)}
 .seal{border-color:var(--coral);color:var(--coral);box-shadow:0 0 22px rgba(255,156,131,.13)}
 @media(max-width:560px){.scene:after{font-size:210px;right:-.3em;top:22vh;opacity:.12}}
 
+
+/* Great Wall of China theme: layered mountain ridges, winding wall and watchtowers. */
+body{background:#142f3a}
+.scene{
+  background:
+    linear-gradient(180deg,rgba(10,31,39,.12),rgba(10,31,39,.72)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3ClinearGradient id='sky' x2='0' y2='1'%3E%3Cstop stop-color='%238bb9b0'/%3E%3Cstop offset='1' stop-color='%23152f3b'/%3E%3C/linearGradient%3E%3ClinearGradient id='stone' x2='0' y2='1'%3E%3Cstop stop-color='%23e0c69b'/%3E%3Cstop offset='1' stop-color='%238b684b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23sky)' d='M0 0h1200v800H0z'/%3E%3Cpath fill='%235b8980' opacity='.8' d='M0 470 130 300 245 440 390 220 520 440 660 260 800 455 955 235 1090 430 1200 300v500H0z'/%3E%3Cpath fill='%23112c38' opacity='.92' d='M0 555 160 405 300 535 455 350 620 540 780 365 940 540 1080 390 1200 505v295H0z'/%3E%3Cpath d='M-30 565Q110 510 220 535T430 500T650 525T865 455T1080 475T1240 405' fill='none' stroke='%234a382d' stroke-width='36' stroke-linecap='round'/%3E%3Cpath d='M-30 548Q110 493 220 518T430 483T650 508T865 438T1080 458T1240 388' fill='none' stroke='url(%23stone)' stroke-width='26' stroke-linecap='round'/%3E%3Cg fill='%23b58d65' stroke='%235a4434' stroke-width='5'%3E%3Cpath d='M135 484v-58h58v58zM125 426l39-28 39 28zM430 474v-62h62v62zM419 412l42-30 42 30zM805 450v-62h62v62zM794 388l42-30 42 30zM1060 435v-60h60v60zM1049 375l41-29 41 29z'/%3E%3C/g%3E%3Cpath d='M0 620Q200 570 400 635T800 610T1200 625v175H0z' fill='%230b222d'/%3E%3C/svg%3E");
+  background-size:cover;
+  background-position:center;
+}
+
 </style>
 </head>
 <body>
